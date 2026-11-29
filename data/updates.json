@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-28T20:16:25.356119+00:00",
+  "updatedAt": "2026-11-29T07:39:26.816186+00:00",
   "items": [
     {
       "id": "tag:github.com,2008:Repository/658928958/v0.40.20-rc0",
-      "title": "v0.40.20-rc0",
+      "title": "v0.40.20",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
-      "publishedAt": "2026-11-27T21:06:59Z",
+      "publishedAt": "2026-11-28T23:06:39Z",
       "source": "Ollama",
       "kind": "Local models",
       "purpose": "Run AI models locally and manage supported cloud models.",
@@ -502,6 +502,16 @@
       "why": "Useful for people who use Ollama or self-hosted models."
     },
     {
+      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev42",
+      "title": "v1.14.0.dev42",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev42",
+      "publishedAt": "2026-11-29T04:57:05Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
       "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev41",
       "title": "v1.14.0.dev41",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev41",
@@ -586,16 +596,6 @@
       "title": "v1.14.0.dev34",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev34",
       "publishedAt": "2026-11-21T04:39:44Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev33",
-      "title": "v1.14.0.dev33",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev33",
-      "publishedAt": "2026-11-20T01:10:27Z",
       "source": "Langflow",
       "kind": "Visual AI builder",
       "purpose": "Create AI flows visually and connect components.",
@@ -802,70 +802,10 @@
       "why": "Useful for search and Q&A over documents or databases."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1313052",
-      "title": "GrayPass",
-      "url": "https://www.producthunt.com/products/graypass",
-      "publishedAt": "2026-11-28T12:15:08-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1286312",
-      "title": "overads.io",
-      "url": "https://www.producthunt.com/products/overads-io",
-      "publishedAt": "2026-11-28T12:13:57-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1320696",
-      "title": "Microsoft-Decision-1.1",
-      "url": "https://www.producthunt.com/products/microsoft-decision-1-1",
-      "publishedAt": "2026-11-28T11:52:09-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1330341",
-      "title": "Superrelay",
-      "url": "https://www.producthunt.com/products/superrelay",
-      "publishedAt": "2026-11-28T11:56:33-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1328913",
-      "title": "gutcheck",
-      "url": "https://www.producthunt.com/products/gutcheck-2",
-      "publishedAt": "2026-11-28T12:12:41-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1329643",
-      "title": "Cognition SWE-2.1",
-      "url": "https://www.producthunt.com/products/cognition-swe-2-1",
-      "publishedAt": "2026-11-28T11:52:12-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1330956",
-      "title": "Bento",
-      "url": "https://www.producthunt.com/products/bento-11",
-      "publishedAt": "2026-11-28T11:52:10-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1326578",
+      "title": "ro",
+      "url": "https://www.producthunt.com/products/ro",
+      "publishedAt": "2026-11-28T23:24:51-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -875,27 +815,87 @@
       "id": "tag:www.producthunt.com,2005:Post/1308474",
       "title": "DearDarling",
       "url": "https://www.producthunt.com/products/deardarling",
-      "publishedAt": "2026-11-28T11:52:13-08:00",
+      "publishedAt": "2026-11-28T23:29:45-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1333341",
-      "title": "NOVA",
-      "url": "https://www.producthunt.com/products/nova-26",
-      "publishedAt": "2026-11-28T11:58:49-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1319623",
+      "title": "Slopie",
+      "url": "https://www.producthunt.com/products/slopie",
+      "publishedAt": "2026-11-28T23:04:05-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1326578",
-      "title": "ro",
-      "url": "https://www.producthunt.com/products/ro",
-      "publishedAt": "2026-11-28T11:52:17-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1313052",
+      "title": "GrayPass",
+      "url": "https://www.producthunt.com/products/graypass",
+      "publishedAt": "2026-11-28T23:38:22-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1286312",
+      "title": "overads.io",
+      "url": "https://www.producthunt.com/products/overads-io",
+      "publishedAt": "2026-11-28T23:38:16-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1329643",
+      "title": "Cognition SWE-2.1",
+      "url": "https://www.producthunt.com/products/cognition-swe-2-1",
+      "publishedAt": "2026-11-28T23:33:02-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1316236",
+      "title": "RetainIQ",
+      "url": "https://www.producthunt.com/products/retainiq-2",
+      "publishedAt": "2026-11-28T23:34:02-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1326649",
+      "title": "Tano",
+      "url": "https://www.producthunt.com/products/tano",
+      "publishedAt": "2026-11-28T23:29:38-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1330341",
+      "title": "Superrelay",
+      "url": "https://www.producthunt.com/products/superrelay",
+      "publishedAt": "2026-11-28T23:00:06-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1320696",
+      "title": "Microsoft-Decision-1.1",
+      "url": "https://www.producthunt.com/products/microsoft-decision-1-1",
+      "publishedAt": "2026-11-28T23:32:44-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
