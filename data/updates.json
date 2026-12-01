@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:38:57.998517+00:00",
+  "updatedAt": "2026-12-01T02:30:38.771063+00:00",
   "items": [
     {
       "id": "tag:github.com,2008:Repository/658928958/v0.40.20-rc0",
@@ -512,6 +512,16 @@
       "why": "Useful for testing AI application ideas faster."
     },
     {
+      "id": "tag:github.com,2008:Repository/599320067/v1.13.5",
+      "title": "v1.13.5",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.13.5",
+      "publishedAt": "2026-11-30T19:09:54Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
       "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev42",
       "title": "v1.14.0.dev42",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev42",
@@ -592,20 +602,30 @@
       "why": "Useful for testing AI application ideas faster."
     },
     {
-      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev35",
-      "title": "v1.14.0.dev35",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev35",
-      "publishedAt": "2026-11-22T00:26:25Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
+      "id": "tag:github.com,2008:Repository/193215554/v2",
+      "title": "v2: :rocket: Release 2.50.4 (#45669)",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
+      "publishedAt": "2026-11-30T08:07:00Z",
+      "source": "n8n",
+      "kind": "Automation",
+      "purpose": "Connect apps, APIs and AI in automated workflows.",
+      "why": "Useful for repeatable content and business automation."
     },
     {
       "id": "tag:github.com,2008:Repository/193215554/stable",
       "title": "stable",
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
       "publishedAt": "2026-11-30T08:19:28Z",
+      "source": "n8n",
+      "kind": "Automation",
+      "purpose": "Connect apps, APIs and AI in automated workflows.",
+      "why": "Useful for repeatable content and business automation."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/193215554/n8n@2.50.5",
+      "title": "n8n@2.50.5",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.5",
+      "publishedAt": "2026-11-30T17:03:03Z",
       "source": "n8n",
       "kind": "Automation",
       "purpose": "Connect apps, APIs and AI in automated workflows.",
@@ -635,7 +655,7 @@
       "id": "tag:github.com,2008:Repository/193215554/beta",
       "title": "beta",
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
-      "publishedAt": "2026-11-30T08:20:27Z",
+      "publishedAt": "2026-11-30T17:00:48Z",
       "source": "n8n",
       "kind": "Automation",
       "purpose": "Connect apps, APIs and AI in automated workflows.",
@@ -676,26 +696,6 @@
       "title": "n8n@3.4.1",
       "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.1",
       "publishedAt": "2026-11-26T07:50:24Z",
-      "source": "n8n",
-      "kind": "Automation",
-      "purpose": "Connect apps, APIs and AI in automated workflows.",
-      "why": "Useful for repeatable content and business automation."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/193215554/n8n@2.50.2",
-      "title": "n8n@2.50.2",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.2",
-      "publishedAt": "2026-11-26T07:27:25Z",
-      "source": "n8n",
-      "kind": "Automation",
-      "purpose": "Connect apps, APIs and AI in automated workflows.",
-      "why": "Useful for repeatable content and business automation."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/193215554/n8n@2.49.7",
-      "title": "n8n@2.49.7",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.7",
-      "publishedAt": "2026-11-26T07:26:05Z",
       "source": "n8n",
       "kind": "Automation",
       "purpose": "Connect apps, APIs and AI in automated workflows.",
@@ -802,50 +802,20 @@
       "why": "Useful for search and Q&A over documents or databases."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1326785",
-      "title": "Nobody Knows My App",
-      "url": "https://www.producthunt.com/products/nobody-knows-my-app-nykma",
-      "publishedAt": "2026-11-30T00:37:27-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1327933",
+      "title": "Episode",
+      "url": "https://www.producthunt.com/products/episode-2",
+      "publishedAt": "2026-11-30T18:08:44-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1322425",
-      "title": "DeskFit",
-      "url": "https://www.producthunt.com/products/deskfit",
-      "publishedAt": "2026-11-30T00:38:05-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1331188",
-      "title": "fastn",
-      "url": "https://www.producthunt.com/products/fastn-ai",
-      "publishedAt": "2026-11-30T00:38:04-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1332558",
-      "title": "AdCtrl",
-      "url": "https://www.producthunt.com/products/adctrl",
-      "publishedAt": "2026-11-30T00:38:03-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1336061",
-      "title": "not24get.me",
-      "url": "https://www.producthunt.com/products/not24get",
-      "publishedAt": "2026-11-30T00:37:59-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1335970",
+      "title": "Velocity CMS",
+      "url": "https://www.producthunt.com/products/velocity-cms",
+      "publishedAt": "2026-11-30T18:04:48-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -855,7 +825,17 @@
       "id": "tag:www.producthunt.com,2005:Post/1333378",
       "title": "Trophy 2.0",
       "url": "https://www.producthunt.com/products/trophy-1-0",
-      "publishedAt": "2026-11-30T00:37:57-08:00",
+      "publishedAt": "2026-11-30T17:55:55-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1331188",
+      "title": "fastn",
+      "url": "https://www.producthunt.com/products/fastn-ai",
+      "publishedAt": "2026-11-30T18:11:20-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -865,7 +845,47 @@
       "id": "tag:www.producthunt.com,2005:Post/1328073",
       "title": "AEOsome",
       "url": "https://www.producthunt.com/products/aeosome",
-      "publishedAt": "2026-11-30T00:38:02-08:00",
+      "publishedAt": "2026-11-30T18:03:35-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1332558",
+      "title": "AdCtrl",
+      "url": "https://www.producthunt.com/products/adctrl",
+      "publishedAt": "2026-11-30T17:59:32-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1321896",
+      "title": "MAI Cyber 2 Flash",
+      "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "publishedAt": "2026-11-30T18:04:11-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1322425",
+      "title": "DeskFit",
+      "url": "https://www.producthunt.com/products/deskfit",
+      "publishedAt": "2026-11-30T18:00:23-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1332092",
+      "title": "Stackpulse",
+      "url": "https://www.producthunt.com/products/stackpulse-2",
+      "publishedAt": "2026-11-30T18:01:37-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -875,27 +895,7 @@
       "id": "tag:www.producthunt.com,2005:Post/1334316",
       "title": "HeyArlo",
       "url": "https://www.producthunt.com/products/heyarlo",
-      "publishedAt": "2026-11-30T00:37:20-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1327933",
-      "title": "Episode",
-      "url": "https://www.producthunt.com/products/episode-2",
-      "publishedAt": "2026-11-30T00:37:17-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1336114",
-      "title": "August Cyber",
-      "url": "https://www.producthunt.com/products/august-cyber",
-      "publishedAt": "2026-11-30T00:37:33-08:00",
+      "publishedAt": "2026-11-30T18:04:11-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
