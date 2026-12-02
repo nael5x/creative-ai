@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-01T02:30:38.771063+00:00",
+  "updatedAt": "2026-12-02T02:57:11.854854+00:00",
   "items": [
+    {
+      "id": "tag:github.com,2008:Repository/658928958/v0.40.20-rc1",
+      "title": "v0.40.20-rc1",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+      "publishedAt": "2026-12-02T02:51:56Z",
+      "source": "Ollama",
+      "kind": "Local models",
+      "purpose": "Run AI models locally and manage supported cloud models.",
+      "why": "Useful for private local AI experimentation and open models."
+    },
     {
       "id": "tag:github.com,2008:Repository/658928958/v0.40.20-rc0",
       "title": "v0.40.20",
@@ -86,16 +96,6 @@
       "title": "v0.40.17-rc2: mlxrunner: adapt saved history to memory pressure (#19678)",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc2",
       "publishedAt": "2026-11-19T23:41:42Z",
-      "source": "Ollama",
-      "kind": "Local models",
-      "purpose": "Run AI models locally and manage supported cloud models.",
-      "why": "Useful for private local AI experimentation and open models."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/658928958/v0.40.17-rc1",
-      "title": "v0.40.17-rc1: mlxrunner: batch speculative verification (#19663)",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc1",
-      "publishedAt": "2026-11-16T16:43:54Z",
       "source": "Ollama",
       "kind": "Local models",
       "purpose": "Run AI models locally and manage supported cloud models.",
@@ -202,6 +202,16 @@
       "why": "Useful for developers building AI products."
     },
     {
+      "id": "tag:github.com,2008:Repository/155220641/v5.25.0",
+      "title": "Release v5.25.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+      "publishedAt": "2026-12-01T18:05:19Z",
+      "source": "Hugging Face",
+      "kind": "Models & datasets",
+      "purpose": "Use and follow open AI model tooling.",
+      "why": "Useful for anyone working with open models."
+    },
+    {
       "id": "tag:github.com,2008:Repository/155220641/v5.24.1",
       "title": "Patch release v5.24.1",
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.1",
@@ -292,14 +302,24 @@
       "why": "Useful for anyone working with open models."
     },
     {
-      "id": "tag:github.com,2008:Repository/155220641/v5.20.1",
-      "title": "Release v5.20.1",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.20.1",
-      "publishedAt": "2026-10-16T13:02:29Z",
-      "source": "Hugging Face",
-      "kind": "Models & datasets",
-      "purpose": "Use and follow open AI model tooling.",
-      "why": "Useful for anyone working with open models."
+      "id": "tag:github.com,2008:Repository/589831718/v0.47.1",
+      "title": "v0.47.1",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.1",
+      "publishedAt": "2026-12-02T00:58:11Z",
+      "source": "ComfyUI",
+      "kind": "Image workflows",
+      "purpose": "Create controlled node-based image-generation workflows.",
+      "why": "Useful for advanced Stable Diffusion users."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/589831718/v0.47.0",
+      "title": "v0.47.0",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
+      "publishedAt": "2026-12-01T02:36:11Z",
+      "source": "ComfyUI",
+      "kind": "Image workflows",
+      "purpose": "Create controlled node-based image-generation workflows.",
+      "why": "Useful for advanced Stable Diffusion users."
     },
     {
       "id": "tag:github.com,2008:Repository/589831718/v0.46.4",
@@ -376,26 +396,6 @@
       "title": "v0.45.4",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.4",
       "publishedAt": "2026-11-15T17:00:36Z",
-      "source": "ComfyUI",
-      "kind": "Image workflows",
-      "purpose": "Create controlled node-based image-generation workflows.",
-      "why": "Useful for advanced Stable Diffusion users."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/589831718/v0.45.3",
-      "title": "v0.45.3",
-      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.3",
-      "publishedAt": "2026-11-12T20:58:31Z",
-      "source": "ComfyUI",
-      "kind": "Image workflows",
-      "purpose": "Create controlled node-based image-generation workflows.",
-      "why": "Useful for advanced Stable Diffusion users."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/589831718/v0.45.2",
-      "title": "v0.45.2",
-      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.2",
-      "publishedAt": "2026-11-11T02:25:54Z",
       "source": "ComfyUI",
       "kind": "Image workflows",
       "purpose": "Create controlled node-based image-generation workflows.",
@@ -502,6 +502,26 @@
       "why": "Useful for people who use Ollama or self-hosted models."
     },
     {
+      "id": "tag:github.com,2008:Repository/599320067/v1.14.0",
+      "title": "v1.14.0",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0",
+      "publishedAt": "2026-12-01T19:45:09Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev44",
+      "title": "v1.14.0.dev44",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev44",
+      "publishedAt": "2026-12-01T03:50:00Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
       "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev43",
       "title": "v1.14.0.dev43",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev43",
@@ -513,9 +533,9 @@
     },
     {
       "id": "tag:github.com,2008:Repository/599320067/v1.13.5",
-      "title": "v1.13.5",
+      "title": "1.13.5",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.13.5",
-      "publishedAt": "2026-11-30T19:09:54Z",
+      "publishedAt": "2026-12-01T17:32:31Z",
       "source": "Langflow",
       "kind": "Visual AI builder",
       "purpose": "Create AI flows visually and connect components.",
@@ -582,40 +602,30 @@
       "why": "Useful for testing AI application ideas faster."
     },
     {
-      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev36",
-      "title": "v1.14.0.dev36",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev36",
-      "publishedAt": "2026-11-23T00:27:12Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/599320067/v1.13.4",
-      "title": "1.13.4",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.13.4",
-      "publishedAt": "2026-11-24T18:07:48Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/193215554/v2",
-      "title": "v2: :rocket: Release 2.50.4 (#45669)",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "publishedAt": "2026-11-30T08:07:00Z",
+      "id": "tag:github.com,2008:Repository/193215554/n8n@3.5.0",
+      "title": "n8n@3.5.0",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.0",
+      "publishedAt": "2026-12-01T08:58:17Z",
       "source": "n8n",
       "kind": "Automation",
       "purpose": "Connect apps, APIs and AI in automated workflows.",
       "why": "Useful for repeatable content and business automation."
     },
     {
-      "id": "tag:github.com,2008:Repository/193215554/stable",
-      "title": "stable",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "publishedAt": "2026-11-30T08:19:28Z",
+      "id": "tag:github.com,2008:Repository/193215554/beta",
+      "title": "beta",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
+      "publishedAt": "2026-12-01T08:56:35Z",
+      "source": "n8n",
+      "kind": "Automation",
+      "purpose": "Connect apps, APIs and AI in automated workflows.",
+      "why": "Useful for repeatable content and business automation."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/193215554/v2",
+      "title": "v2: :rocket: Release 2.50.5 (#45803)",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
+      "publishedAt": "2026-11-30T16:46:05Z",
       "source": "n8n",
       "kind": "Automation",
       "purpose": "Connect apps, APIs and AI in automated workflows.",
@@ -652,16 +662,6 @@
       "why": "Useful for repeatable content and business automation."
     },
     {
-      "id": "tag:github.com,2008:Repository/193215554/beta",
-      "title": "beta",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
-      "publishedAt": "2026-11-30T17:00:48Z",
-      "source": "n8n",
-      "kind": "Automation",
-      "purpose": "Connect apps, APIs and AI in automated workflows.",
-      "why": "Useful for repeatable content and business automation."
-    },
-    {
       "id": "tag:github.com,2008:Repository/193215554/n8n@2.50.3",
       "title": "n8n@2.50.3",
       "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.3",
@@ -692,10 +692,10 @@
       "why": "Useful for repeatable content and business automation."
     },
     {
-      "id": "tag:github.com,2008:Repository/193215554/n8n@3.4.1",
-      "title": "n8n@3.4.1",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.1",
-      "publishedAt": "2026-11-26T07:50:24Z",
+      "id": "tag:github.com,2008:Repository/193215554/stable",
+      "title": "stable",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
+      "publishedAt": "2026-12-01T08:59:24Z",
       "source": "n8n",
       "kind": "Automation",
       "purpose": "Connect apps, APIs and AI in automated workflows.",
@@ -802,100 +802,100 @@
       "why": "Useful for search and Q&A over documents or databases."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1327933",
-      "title": "Episode",
-      "url": "https://www.producthunt.com/products/episode-2",
-      "publishedAt": "2026-11-30T18:08:44-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1337597",
+      "title": "Upgaze",
+      "url": "https://www.producthunt.com/products/upgaze",
+      "publishedAt": "2026-12-01T14:26:47-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1335970",
-      "title": "Velocity CMS",
-      "url": "https://www.producthunt.com/products/velocity-cms",
-      "publishedAt": "2026-11-30T18:04:48-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1322145",
+      "title": "Arcangel",
+      "url": "https://www.producthunt.com/products/arcangel-ai",
+      "publishedAt": "2026-12-01T18:30:23-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1333378",
-      "title": "Trophy 2.0",
-      "url": "https://www.producthunt.com/products/trophy-1-0",
-      "publishedAt": "2026-11-30T17:55:55-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1329681",
+      "title": "slsh.it",
+      "url": "https://www.producthunt.com/products/slsh-it",
+      "publishedAt": "2026-12-01T18:22:35-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1331188",
-      "title": "fastn",
-      "url": "https://www.producthunt.com/products/fastn-ai",
-      "publishedAt": "2026-11-30T18:11:20-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1337858",
+      "title": "ViNote",
+      "url": "https://www.producthunt.com/products/vinote",
+      "publishedAt": "2026-12-01T15:40:03-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1328073",
-      "title": "AEOsome",
-      "url": "https://www.producthunt.com/products/aeosome",
-      "publishedAt": "2026-11-30T18:03:35-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1328999",
+      "title": "Watari",
+      "url": "https://www.producthunt.com/products/watari",
+      "publishedAt": "2026-12-01T16:47:41-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1332558",
-      "title": "AdCtrl",
-      "url": "https://www.producthunt.com/products/adctrl",
-      "publishedAt": "2026-11-30T17:59:32-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1337351",
+      "title": "Raybeam",
+      "url": "https://www.producthunt.com/products/raybeam",
+      "publishedAt": "2026-12-01T09:10:42-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1321896",
-      "title": "MAI Cyber 2 Flash",
-      "url": "https://www.producthunt.com/products/mai-image-2-3",
-      "publishedAt": "2026-11-30T18:04:11-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1314851",
+      "title": "Samva",
+      "url": "https://www.producthunt.com/products/samva",
+      "publishedAt": "2026-12-01T16:09:11-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1322425",
-      "title": "DeskFit",
-      "url": "https://www.producthunt.com/products/deskfit",
-      "publishedAt": "2026-11-30T18:00:23-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1337046",
+      "title": "Wrap",
+      "url": "https://www.producthunt.com/products/wrap-for-mac",
+      "publishedAt": "2026-12-01T18:22:12-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1332092",
-      "title": "Stackpulse",
-      "url": "https://www.producthunt.com/products/stackpulse-2",
-      "publishedAt": "2026-11-30T18:01:37-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1337153",
+      "title": "Reckon",
+      "url": "https://www.producthunt.com/products/reckon-2",
+      "publishedAt": "2026-12-01T18:27:02-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1334316",
-      "title": "HeyArlo",
-      "url": "https://www.producthunt.com/products/heyarlo",
-      "publishedAt": "2026-11-30T18:04:11-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1337958",
+      "title": "AWS Quick Docs, Sheets & Slides",
+      "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+      "publishedAt": "2026-12-01T10:49:59-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
