@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-04T20:57:53.975942+00:00",
+  "updatedAt": "2026-12-05T07:59:25.982698+00:00",
   "items": [
+    {
+      "id": "tag:github.com,2008:Repository/658928958/v0.40.22-rc0",
+      "title": "v0.40.22-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "publishedAt": "2026-12-04T23:15:13Z",
+      "source": "Ollama",
+      "kind": "Local models",
+      "purpose": "Run AI models locally and manage supported cloud models.",
+      "why": "Useful for private local AI experimentation and open models."
+    },
     {
       "id": "tag:github.com,2008:Repository/658928958/v0.40.21",
       "title": "v0.40.21",
@@ -92,14 +102,44 @@
       "why": "Useful for private local AI experimentation and open models."
     },
     {
-      "id": "tag:github.com,2008:Repository/658928958/v0.40.18",
-      "title": "v0.40.18",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
-      "publishedAt": "2026-11-24T08:27:44Z",
-      "source": "Ollama",
-      "kind": "Local models",
-      "purpose": "Run AI models locally and manage supported cloud models.",
-      "why": "Useful for private local AI experimentation and open models."
+      "id": "tag:github.com,2008:Repository/552661142/langchain-openai==1.8.7",
+      "title": "langchain-openai==1.8.7",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
+      "publishedAt": "2026-12-04T21:18:45Z",
+      "source": "LangChain",
+      "kind": "AI development",
+      "purpose": "Build assistants, agents and RAG applications.",
+      "why": "Useful for developers building AI products."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/552661142/langchain-core==1.9.1",
+      "title": "langchain-core==1.9.1",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1",
+      "publishedAt": "2026-12-04T21:00:22Z",
+      "source": "LangChain",
+      "kind": "AI development",
+      "purpose": "Build assistants, agents and RAG applications.",
+      "why": "Useful for developers building AI products."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/552661142/langchain-anthropic==1.9.0",
+      "title": "langchain-anthropic==1.9.0",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0",
+      "publishedAt": "2026-12-04T21:15:19Z",
+      "source": "LangChain",
+      "kind": "AI development",
+      "purpose": "Build assistants, agents and RAG applications.",
+      "why": "Useful for developers building AI products."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/552661142/langchain==1.5.3.dev1",
+      "title": "langchain==1.5.3.dev1",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1",
+      "publishedAt": "2026-12-04T21:43:11Z",
+      "source": "LangChain",
+      "kind": "AI development",
+      "purpose": "Build assistants, agents and RAG applications.",
+      "why": "Useful for developers building AI products."
     },
     {
       "id": "tag:github.com,2008:Repository/552661142/langchain-openai==1.8.6",
@@ -156,46 +196,6 @@
       "title": "langchain-text-splitters==1.2.0",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-text-splitters%3D%3D1.2.0",
       "publishedAt": "2026-11-23T16:11:46Z",
-      "source": "LangChain",
-      "kind": "AI development",
-      "purpose": "Build assistants, agents and RAG applications.",
-      "why": "Useful for developers building AI products."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/552661142/langchain-tests==1.2.0",
-      "title": "langchain-tests==1.2.0",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-tests%3D%3D1.2.0",
-      "publishedAt": "2026-11-23T16:14:26Z",
-      "source": "LangChain",
-      "kind": "AI development",
-      "purpose": "Build assistants, agents and RAG applications.",
-      "why": "Useful for developers building AI products."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/552661142/langchain-qdrant==1.2.0",
-      "title": "langchain-qdrant==1.2.0",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
-      "publishedAt": "2026-11-23T17:04:41Z",
-      "source": "LangChain",
-      "kind": "AI development",
-      "purpose": "Build assistants, agents and RAG applications.",
-      "why": "Useful for developers building AI products."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/552661142/langchain-perplexity==1.5.0",
-      "title": "langchain-perplexity==1.5.0",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-perplexity%3D%3D1.5.0",
-      "publishedAt": "2026-11-23T16:51:05Z",
-      "source": "LangChain",
-      "kind": "AI development",
-      "purpose": "Build assistants, agents and RAG applications.",
-      "why": "Useful for developers building AI products."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/552661142/langchain-ollama==1.2.0",
-      "title": "langchain-ollama==1.2.0",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-ollama%3D%3D1.2.0",
-      "publishedAt": "2026-11-23T16:16:08Z",
       "source": "LangChain",
       "kind": "AI development",
       "purpose": "Build assistants, agents and RAG applications.",
@@ -302,6 +302,16 @@
       "why": "Useful for anyone working with open models."
     },
     {
+      "id": "tag:github.com,2008:Repository/589831718/v0.47.3",
+      "title": "v0.47.3",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.3",
+      "publishedAt": "2026-12-05T01:53:05Z",
+      "source": "ComfyUI",
+      "kind": "Image workflows",
+      "purpose": "Create controlled node-based image-generation workflows.",
+      "why": "Useful for advanced Stable Diffusion users."
+    },
+    {
       "id": "tag:github.com,2008:Repository/589831718/v0.47.2",
       "title": "v0.47.2",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.2",
@@ -386,16 +396,6 @@
       "title": "v0.45.6",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.6",
       "publishedAt": "2026-11-17T22:47:35Z",
-      "source": "ComfyUI",
-      "kind": "Image workflows",
-      "purpose": "Create controlled node-based image-generation workflows.",
-      "why": "Useful for advanced Stable Diffusion users."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/589831718/v0.45.5",
-      "title": "v0.45.5",
-      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.5",
-      "publishedAt": "2026-11-17T02:07:45Z",
       "source": "ComfyUI",
       "kind": "Image workflows",
       "purpose": "Create controlled node-based image-generation workflows.",
@@ -502,6 +502,16 @@
       "why": "Useful for people who use Ollama or self-hosted models."
     },
     {
+      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev48",
+      "title": "v1.14.0.dev48",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev48",
+      "publishedAt": "2026-12-05T00:24:44Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
       "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev47",
       "title": "v1.14.0.dev47",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev47",
@@ -586,16 +596,6 @@
       "title": "v1.14.0.dev41",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev41",
       "publishedAt": "2026-11-28T00:24:09Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev40",
-      "title": "v1.14.0.dev40",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev40",
-      "publishedAt": "2026-11-27T17:06:59Z",
       "source": "Langflow",
       "kind": "Visual AI builder",
       "purpose": "Create AI flows visually and connect components.",
@@ -802,30 +802,10 @@
       "why": "Useful for search and Q&A over documents or databases."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1302849",
-      "title": "SoduWork",
-      "url": "https://www.producthunt.com/products/soduwork",
-      "publishedAt": "2026-12-04T12:53:27-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1304957",
-      "title": "Glen",
-      "url": "https://www.producthunt.com/products/glen",
-      "publishedAt": "2026-12-04T12:56:28-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1304445",
-      "title": "Mikama for Stripe",
-      "url": "https://www.producthunt.com/products/mikama-for-stripe",
-      "publishedAt": "2026-12-04T12:55:00-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1341196",
+      "title": "Laravel Go",
+      "url": "https://www.producthunt.com/products/laravel-framework",
+      "publishedAt": "2026-12-04T23:16:06-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -835,27 +815,17 @@
       "id": "tag:www.producthunt.com,2005:Post/1342606",
       "title": "MiniMax M4",
       "url": "https://www.producthunt.com/products/minimax",
-      "publishedAt": "2026-12-04T12:14:59-08:00",
+      "publishedAt": "2026-12-04T23:08:17-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1342226",
-      "title": "MAI Transcribe 2.5",
-      "url": "https://www.producthunt.com/products/mai-image-2-3",
-      "publishedAt": "2026-12-04T11:56:20-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1333200",
-      "title": "finerd split",
-      "url": "https://www.producthunt.com/products/finerd-split",
-      "publishedAt": "2026-12-04T12:53:21-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1304445",
+      "title": "Mikama for Stripe",
+      "url": "https://www.producthunt.com/products/mikama-for-stripe",
+      "publishedAt": "2026-12-04T23:58:20-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -865,27 +835,37 @@
       "id": "tag:www.producthunt.com,2005:Post/1333591",
       "title": "Pictory",
       "url": "https://www.producthunt.com/products/pictory",
-      "publishedAt": "2026-12-04T12:46:59-08:00",
+      "publishedAt": "2026-12-04T23:57:48-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1342942",
-      "title": "Doodle 1.0 for Windows",
-      "url": "https://www.producthunt.com/products/doodle-5",
-      "publishedAt": "2026-12-04T12:23:47-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1302849",
+      "title": "SoduWork",
+      "url": "https://www.producthunt.com/products/soduwork",
+      "publishedAt": "2026-12-04T23:57:10-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1342382",
-      "title": "Deeta",
-      "url": "https://www.producthunt.com/products/deeta",
-      "publishedAt": "2026-12-04T12:57:18-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1342452",
+      "title": "Duospot",
+      "url": "https://www.producthunt.com/products/duospot",
+      "publishedAt": "2026-12-04T23:57:39-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1336773",
+      "title": "sploithound",
+      "url": "https://www.producthunt.com/products/sploithound",
+      "publishedAt": "2026-12-04T23:57:51-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -895,7 +875,27 @@
       "id": "tag:www.producthunt.com,2005:Post/1186391",
       "title": "Otari by Mozilla AI",
       "url": "https://www.producthunt.com/products/mozilla-ai",
-      "publishedAt": "2026-12-04T12:28:34-08:00",
+      "publishedAt": "2026-12-04T23:57:53-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1342382",
+      "title": "Deeta",
+      "url": "https://www.producthunt.com/products/deeta",
+      "publishedAt": "2026-12-04T23:47:40-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1333200",
+      "title": "finerd split",
+      "url": "https://www.producthunt.com/products/finerd-split",
+      "publishedAt": "2026-12-04T23:48:31-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
