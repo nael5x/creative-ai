@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:40:00.487647+00:00",
+  "updatedAt": "2026-12-06T07:45:57.982722+00:00",
   "items": [
     {
       "id": "tag:github.com,2008:Repository/658928958/v0.40.22-rc0",
@@ -502,6 +502,26 @@
       "why": "Useful for people who use Ollama or self-hosted models."
     },
     {
+      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev50",
+      "title": "v1.14.0.dev50",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev50",
+      "publishedAt": "2026-12-06T02:58:14Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev49",
+      "title": "v1.14.0.dev49",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev49",
+      "publishedAt": "2026-12-06T00:26:23Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
       "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev48",
       "title": "v1.14.0.dev48",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev48",
@@ -576,26 +596,6 @@
       "title": "1.13.5",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.13.5",
       "publishedAt": "2026-12-01T17:32:31Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev42",
-      "title": "v1.14.0.dev42",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev42",
-      "publishedAt": "2026-11-29T04:57:05Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev41",
-      "title": "v1.14.0.dev41",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev41",
-      "publishedAt": "2026-11-28T00:24:09Z",
       "source": "Langflow",
       "kind": "Visual AI builder",
       "purpose": "Create AI flows visually and connect components.",
@@ -802,20 +802,80 @@
       "why": "Useful for search and Q&A over documents or databases."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1329640",
-      "title": "Wispr Flow Canto-2",
-      "url": "https://www.producthunt.com/products/wisprflow",
-      "publishedAt": "2026-12-05T12:39:21-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1322203",
+      "title": "Clipjack",
+      "url": "https://www.producthunt.com/products/clipjack",
+      "publishedAt": "2026-12-05T23:37:46-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1339632",
-      "title": "Toat",
-      "url": "https://www.producthunt.com/products/toat",
-      "publishedAt": "2026-12-05T12:22:45-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1335484",
+      "title": "Hannes Free Music Tools",
+      "url": "https://www.producthunt.com/products/hannes-free-music-tools",
+      "publishedAt": "2026-12-05T23:08:50-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1325130",
+      "title": "posy",
+      "url": "https://www.producthunt.com/products/posy-3",
+      "publishedAt": "2026-12-05T23:36:19-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1342905",
+      "title": "Molmo 3",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+      "publishedAt": "2026-12-05T23:08:36-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1294053",
+      "title": "Marsell",
+      "url": "https://www.producthunt.com/products/marsell",
+      "publishedAt": "2026-12-05T23:23:59-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1339434",
+      "title": "DockDoor Pro",
+      "url": "https://www.producthunt.com/products/dockdoor-pro",
+      "publishedAt": "2026-12-05T23:09:21-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1337092",
+      "title": "Backup Atlas",
+      "url": "https://www.producthunt.com/products/backup-atlas",
+      "publishedAt": "2026-12-05T23:08:55-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1337856",
+      "title": "ccdeck",
+      "url": "https://www.producthunt.com/products/ccdeck",
+      "publishedAt": "2026-12-05T23:08:57-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -825,67 +885,7 @@
       "id": "tag:www.producthunt.com,2005:Post/1322148",
       "title": "Automono",
       "url": "https://www.producthunt.com/products/automono",
-      "publishedAt": "2026-12-05T10:54:53-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1328239",
-      "title": "still.boom",
-      "url": "https://www.producthunt.com/products/still-boom",
-      "publishedAt": "2026-12-05T10:37:04-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1304365",
-      "title": "ROOTKey MCP",
-      "url": "https://www.producthunt.com/products/rootkey-mcp",
-      "publishedAt": "2026-12-05T09:38:17-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1338937",
-      "title": "Notion Notetaker",
-      "url": "https://www.producthunt.com/products/notion",
-      "publishedAt": "2026-12-05T12:22:45-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1322203",
-      "title": "Clipjack",
-      "url": "https://www.producthunt.com/products/clipjack",
-      "publishedAt": "2026-12-05T12:22:45-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1338518",
-      "title": "Burrow for Mac",
-      "url": "https://www.producthunt.com/products/burrow-for-mac-2",
-      "publishedAt": "2026-12-05T10:47:06-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1310127",
-      "title": "CybeDefend Open Source",
-      "url": "https://www.producthunt.com/products/cybedefend",
-      "publishedAt": "2026-12-05T12:22:45-08:00",
+      "publishedAt": "2026-12-05T23:08:45-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -895,7 +895,7 @@
       "id": "tag:www.producthunt.com,2005:Post/1342138",
       "title": "Deskora",
       "url": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac",
-      "publishedAt": "2026-12-05T11:49:47-08:00",
+      "publishedAt": "2026-12-05T23:08:41-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
