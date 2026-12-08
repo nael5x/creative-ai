@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:30:24.522074+00:00",
+  "updatedAt": "2026-12-08T02:15:47.207655+00:00",
   "items": [
     {
       "id": "tag:github.com,2008:Repository/658928958/v0.40.22-rc0",
@@ -102,6 +102,16 @@
       "why": "Useful for private local AI experimentation and open models."
     },
     {
+      "id": "tag:github.com,2008:Repository/552661142/langchain-openai==1.8.8",
+      "title": "langchain-openai==1.8.8",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8",
+      "publishedAt": "2026-12-07T18:27:39Z",
+      "source": "LangChain",
+      "kind": "AI development",
+      "purpose": "Build assistants, agents and RAG applications.",
+      "why": "Useful for developers building AI products."
+    },
+    {
       "id": "tag:github.com,2008:Repository/552661142/langchain-core==1.9.2",
       "title": "langchain-core==1.9.2",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
@@ -192,14 +202,14 @@
       "why": "Useful for developers building AI products."
     },
     {
-      "id": "tag:github.com,2008:Repository/552661142/langchain-anthropic==1.7.13",
-      "title": "langchain-anthropic==1.7.13",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.13",
-      "publishedAt": "2026-11-25T21:42:01Z",
-      "source": "LangChain",
-      "kind": "AI development",
-      "purpose": "Build assistants, agents and RAG applications.",
-      "why": "Useful for developers building AI products."
+      "id": "tag:github.com,2008:Repository/155220641/v5.27.0",
+      "title": "Release v5.27.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "publishedAt": "2026-12-07T17:05:26Z",
+      "source": "Hugging Face",
+      "kind": "Models & datasets",
+      "purpose": "Use and follow open AI model tooling.",
+      "why": "Useful for anyone working with open models."
     },
     {
       "id": "tag:github.com,2008:Repository/155220641/v5.26.0",
@@ -292,14 +302,14 @@
       "why": "Useful for anyone working with open models."
     },
     {
-      "id": "tag:github.com,2008:Repository/155220641/v5.21.1",
-      "title": "Patch release v5.21.1",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.21.1",
-      "publishedAt": "2026-10-29T08:35:02Z",
-      "source": "Hugging Face",
-      "kind": "Models & datasets",
-      "purpose": "Use and follow open AI model tooling.",
-      "why": "Useful for anyone working with open models."
+      "id": "tag:github.com,2008:Repository/589831718/v0.47.4",
+      "title": "v0.47.4",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.4",
+      "publishedAt": "2026-12-07T21:26:18Z",
+      "source": "ComfyUI",
+      "kind": "Image workflows",
+      "purpose": "Create controlled node-based image-generation workflows.",
+      "why": "Useful for advanced Stable Diffusion users."
     },
     {
       "id": "tag:github.com,2008:Repository/589831718/v0.47.3",
@@ -392,14 +402,14 @@
       "why": "Useful for advanced Stable Diffusion users."
     },
     {
-      "id": "tag:github.com,2008:Repository/589831718/v0.45.6",
-      "title": "v0.45.6",
-      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.6",
-      "publishedAt": "2026-11-17T22:47:35Z",
-      "source": "ComfyUI",
-      "kind": "Image workflows",
-      "purpose": "Create controlled node-based image-generation workflows.",
-      "why": "Useful for advanced Stable Diffusion users."
+      "id": "tag:github.com,2008:Repository/701547123/v0.14.0",
+      "title": "v0.14.0",
+      "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.0",
+      "publishedAt": "2026-12-07T23:23:39Z",
+      "source": "Open WebUI",
+      "kind": "Local AI UI",
+      "purpose": "Use local or remote AI models in a browser interface.",
+      "why": "Useful for people who use Ollama or self-hosted models."
     },
     {
       "id": "tag:github.com,2008:Repository/701547123/v0.13.5",
@@ -492,14 +502,14 @@
       "why": "Useful for people who use Ollama or self-hosted models."
     },
     {
-      "id": "tag:github.com,2008:Repository/701547123/v0.12.2",
-      "title": "v0.12.2",
-      "url": "https://github.com/open-webui/open-webui/releases/tag/v0.12.2",
-      "publishedAt": "2026-10-14T21:07:29Z",
-      "source": "Open WebUI",
-      "kind": "Local AI UI",
-      "purpose": "Use local or remote AI models in a browser interface.",
-      "why": "Useful for people who use Ollama or self-hosted models."
+      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev52",
+      "title": "v1.14.0.dev52",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev52",
+      "publishedAt": "2026-12-08T00:24:02Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
     },
     {
       "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev51",
@@ -592,20 +602,20 @@
       "why": "Useful for testing AI application ideas faster."
     },
     {
-      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev43",
-      "title": "v1.14.0.dev43",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev43",
-      "publishedAt": "2026-11-30T04:11:46Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
-    },
-    {
       "id": "tag:github.com,2008:Repository/193215554/v2",
       "title": "v2",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
       "publishedAt": "2026-12-07T08:23:42Z",
+      "source": "n8n",
+      "kind": "Automation",
+      "purpose": "Connect apps, APIs and AI in automated workflows.",
+      "why": "Useful for repeatable content and business automation."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/193215554/v1",
+      "title": "v1: :rocket: Release 1.123.104 (#46547)",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/v1",
+      "publishedAt": "2026-12-07T08:25:43Z",
       "source": "n8n",
       "kind": "Automation",
       "purpose": "Connect apps, APIs and AI in automated workflows.",
@@ -652,6 +662,16 @@
       "why": "Useful for repeatable content and business automation."
     },
     {
+      "id": "tag:github.com,2008:Repository/193215554/n8n@1.123.104",
+      "title": "n8n@1.123.104",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.104",
+      "publishedAt": "2026-12-07T08:48:07Z",
+      "source": "n8n",
+      "kind": "Automation",
+      "purpose": "Connect apps, APIs and AI in automated workflows.",
+      "why": "Useful for repeatable content and business automation."
+    },
+    {
       "id": "tag:github.com,2008:Repository/193215554/beta",
       "title": "beta",
       "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
@@ -676,26 +696,6 @@
       "title": "n8n@3.4.4",
       "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.4",
       "publishedAt": "2026-12-04T08:22:24Z",
-      "source": "n8n",
-      "kind": "Automation",
-      "purpose": "Connect apps, APIs and AI in automated workflows.",
-      "why": "Useful for repeatable content and business automation."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/193215554/n8n@2.50.7",
-      "title": "n8n@2.50.7",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.7",
-      "publishedAt": "2026-12-04T08:21:57Z",
-      "source": "n8n",
-      "kind": "Automation",
-      "purpose": "Connect apps, APIs and AI in automated workflows.",
-      "why": "Useful for repeatable content and business automation."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/193215554/n8n@3.5.2",
-      "title": "n8n@3.5.2",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.2",
-      "publishedAt": "2026-12-03T08:23:40Z",
       "source": "n8n",
       "kind": "Automation",
       "purpose": "Connect apps, APIs and AI in automated workflows.",
@@ -802,40 +802,10 @@
       "why": "Useful for search and Q&A over documents or databases."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1346193",
-      "title": "Index for Mac",
-      "url": "https://www.producthunt.com/products/unite-for-macos",
-      "publishedAt": "2026-12-07T00:29:48-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1335159",
-      "title": "OpenPencil",
-      "url": "https://www.producthunt.com/products/openpencil-2",
-      "publishedAt": "2026-12-07T00:29:49-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1345497",
-      "title": "Motn 2.0",
-      "url": "https://www.producthunt.com/products/motn-ai",
-      "publishedAt": "2026-12-07T00:29:48-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1336386",
-      "title": "Human Context MCP",
-      "url": "https://www.producthunt.com/products/socialprofiler",
-      "publishedAt": "2026-12-07T00:29:42-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1340510",
+      "title": "SubQ Savant",
+      "url": "https://www.producthunt.com/products/subq-savant",
+      "publishedAt": "2026-12-07T17:57:57-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -845,27 +815,7 @@
       "id": "tag:www.producthunt.com,2005:Post/1341842",
       "title": "Featurebase",
       "url": "https://www.producthunt.com/products/featurebase",
-      "publishedAt": "2026-12-07T00:29:29-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1346293",
-      "title": "OpenBase by Afterfault",
-      "url": "https://www.producthunt.com/products/openbase-by-afterfault",
-      "publishedAt": "2026-12-07T00:19:53-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1346720",
-      "title": "Dimble",
-      "url": "https://www.producthunt.com/products/dimble",
-      "publishedAt": "2026-12-07T00:12:45-08:00",
+      "publishedAt": "2026-12-07T18:10:26-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -875,17 +825,47 @@
       "id": "tag:www.producthunt.com,2005:Post/1343753",
       "title": "numen",
       "url": "https://www.producthunt.com/products/numen-2",
-      "publishedAt": "2026-12-07T00:24:00-08:00",
+      "publishedAt": "2026-12-07T15:13:59-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1346292",
-      "title": "FirstRun",
-      "url": "https://www.producthunt.com/products/firstrun",
-      "publishedAt": "2026-12-07T00:22:01-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1341048",
+      "title": "Alesia",
+      "url": "https://www.producthunt.com/products/alesia",
+      "publishedAt": "2026-12-07T17:31:02-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1345497",
+      "title": "Motn 2.0",
+      "url": "https://www.producthunt.com/products/motn-ai",
+      "publishedAt": "2026-12-07T17:17:18-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1346519",
+      "title": "Opaline",
+      "url": "https://www.producthunt.com/products/rudel",
+      "publishedAt": "2026-12-07T17:30:51-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1335159",
+      "title": "OpenPencil",
+      "url": "https://www.producthunt.com/products/openpencil-2",
+      "publishedAt": "2026-12-07T17:57:40-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -895,7 +875,27 @@
       "id": "tag:www.producthunt.com,2005:Post/1345786",
       "title": "HelpRange",
       "url": "https://www.producthunt.com/products/helprange",
-      "publishedAt": "2026-12-07T00:28:20-08:00",
+      "publishedAt": "2026-12-07T14:36:46-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1346337",
+      "title": "Virtual Audio Cable",
+      "url": "https://www.producthunt.com/products/virtual-audio-cable",
+      "publishedAt": "2026-12-07T15:33:12-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1346293",
+      "title": "OpenBase by Afterfault",
+      "url": "https://www.producthunt.com/products/openbase-by-afterfault",
+      "publishedAt": "2026-12-07T17:31:36-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
