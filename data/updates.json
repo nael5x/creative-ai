@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:43:50.455348+00:00",
+  "updatedAt": "2026-12-09T11:38:43.250820+00:00",
   "items": [
     {
       "id": "tag:github.com,2008:Repository/658928958/v0.40.22-rc1",
@@ -102,6 +102,16 @@
       "why": "Useful for private local AI experimentation and open models."
     },
     {
+      "id": "tag:github.com,2008:Repository/552661142/langchain==1.5.3",
+      "title": "langchain==1.5.3",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3",
+      "publishedAt": "2026-12-09T02:16:00Z",
+      "source": "LangChain",
+      "kind": "AI development",
+      "purpose": "Build assistants, agents and RAG applications.",
+      "why": "Useful for developers building AI products."
+    },
+    {
       "id": "tag:github.com,2008:Repository/552661142/langchain==1.5.3.dev2",
       "title": "langchain==1.5.3.dev2",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2",
@@ -186,16 +196,6 @@
       "title": "langchain-core==1.9.0",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
       "publishedAt": "2026-12-04T20:27:17Z",
-      "source": "LangChain",
-      "kind": "AI development",
-      "purpose": "Build assistants, agents and RAG applications.",
-      "why": "Useful for developers building AI products."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/552661142/langchain-anthropic==1.8.0",
-      "title": "langchain-anthropic==1.8.0",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
-      "publishedAt": "2026-12-03T17:02:19Z",
       "source": "LangChain",
       "kind": "AI development",
       "purpose": "Build assistants, agents and RAG applications.",
@@ -502,6 +502,36 @@
       "why": "Useful for people who use Ollama or self-hosted models."
     },
     {
+      "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev1",
+      "title": "v1.15.0.dev1",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev1",
+      "publishedAt": "2026-12-09T05:04:05Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev0",
+      "title": "v1.15.0.dev0",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev0",
+      "publishedAt": "2026-12-09T00:24:09Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/599320067/v1.14.0",
+      "title": "1.14.0",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0",
+      "publishedAt": "2026-12-08T23:48:07Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
       "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev52",
       "title": "v1.14.0.dev52",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev52",
@@ -572,34 +602,44 @@
       "why": "Useful for testing AI application ideas faster."
     },
     {
-      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev45",
-      "title": "v1.14.0.dev45",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev45",
-      "publishedAt": "2026-12-02T16:01:55Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
+      "id": "tag:github.com,2008:Repository/193215554/v1",
+      "title": "v1: :rocket: Release 1.123.105 (#46814)",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/v1",
+      "publishedAt": "2026-12-09T08:18:16Z",
+      "source": "n8n",
+      "kind": "Automation",
+      "purpose": "Connect apps, APIs and AI in automated workflows.",
+      "why": "Useful for repeatable content and business automation."
     },
     {
-      "id": "tag:github.com,2008:Repository/599320067/v1.14.0",
-      "title": "v1.14.0",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0",
-      "publishedAt": "2026-12-01T19:45:09Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
+      "id": "tag:github.com,2008:Repository/193215554/stable",
+      "title": "stable",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
+      "publishedAt": "2026-12-09T08:34:34Z",
+      "source": "n8n",
+      "kind": "Automation",
+      "purpose": "Connect apps, APIs and AI in automated workflows.",
+      "why": "Useful for repeatable content and business automation."
     },
     {
-      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev44",
-      "title": "v1.14.0.dev44",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev44",
-      "publishedAt": "2026-12-01T03:50:00Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
+      "id": "tag:github.com,2008:Repository/193215554/n8n@3.5.5",
+      "title": "n8n@3.5.5",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.5",
+      "publishedAt": "2026-12-09T08:36:54Z",
+      "source": "n8n",
+      "kind": "Automation",
+      "purpose": "Connect apps, APIs and AI in automated workflows.",
+      "why": "Useful for repeatable content and business automation."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/193215554/n8n@1.123.105",
+      "title": "n8n@1.123.105",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.105",
+      "publishedAt": "2026-12-09T08:40:18Z",
+      "source": "n8n",
+      "kind": "Automation",
+      "purpose": "Connect apps, APIs and AI in automated workflows.",
+      "why": "Useful for repeatable content and business automation."
     },
     {
       "id": "tag:github.com,2008:Repository/193215554/n8n@3.6.0",
@@ -632,26 +672,6 @@
       "why": "Useful for repeatable content and business automation."
     },
     {
-      "id": "tag:github.com,2008:Repository/193215554/v1",
-      "title": "v1: :rocket: Release 1.123.104 (#46547)",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/v1",
-      "publishedAt": "2026-12-07T08:25:43Z",
-      "source": "n8n",
-      "kind": "Automation",
-      "purpose": "Connect apps, APIs and AI in automated workflows.",
-      "why": "Useful for repeatable content and business automation."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/193215554/stable",
-      "title": "stable",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "publishedAt": "2026-12-08T10:29:07Z",
-      "source": "n8n",
-      "kind": "Automation",
-      "purpose": "Connect apps, APIs and AI in automated workflows.",
-      "why": "Useful for repeatable content and business automation."
-    },
-    {
       "id": "tag:github.com,2008:Repository/193215554/n8n@3.5.4",
       "title": "n8n@3.5.4",
       "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.4",
@@ -676,26 +696,6 @@
       "title": "n8n@2.50.8",
       "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.8",
       "publishedAt": "2026-12-07T08:23:41Z",
-      "source": "n8n",
-      "kind": "Automation",
-      "purpose": "Connect apps, APIs and AI in automated workflows.",
-      "why": "Useful for repeatable content and business automation."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/193215554/n8n@1.123.104",
-      "title": "n8n@1.123.104",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.104",
-      "publishedAt": "2026-12-07T08:48:07Z",
-      "source": "n8n",
-      "kind": "Automation",
-      "purpose": "Connect apps, APIs and AI in automated workflows.",
-      "why": "Useful for repeatable content and business automation."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/193215554/n8n@3.5.3",
-      "title": "n8n@3.5.3",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.3",
-      "publishedAt": "2026-12-04T08:22:48Z",
       "source": "n8n",
       "kind": "Automation",
       "purpose": "Connect apps, APIs and AI in automated workflows.",
@@ -802,100 +802,100 @@
       "why": "Useful for search and Q&A over documents or databases."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1348309",
-      "title": "Weave Code Max",
-      "url": "https://www.producthunt.com/products/weave",
-      "publishedAt": "2026-12-08T10:14:32-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1336292",
+      "title": "Blutui",
+      "url": "https://www.producthunt.com/products/blutui",
+      "publishedAt": "2026-12-09T03:31:20-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1344231",
-      "title": "Buffy by Freebuff",
-      "url": "https://www.producthunt.com/products/freebuff-2",
-      "publishedAt": "2026-12-08T10:41:11-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1310522",
+      "title": "Switch AI",
+      "url": "https://www.producthunt.com/products/switch-11",
+      "publishedAt": "2026-12-09T03:37:47-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1348283",
-      "title": "Mo for Pull Requests",
-      "url": "https://www.producthunt.com/products/momentic-3",
-      "publishedAt": "2026-12-08T10:42:41-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1341331",
+      "title": "Haiva Companion",
+      "url": "https://www.producthunt.com/products/haiva",
+      "publishedAt": "2026-12-09T03:26:30-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1348736",
-      "title": "Seekflo",
-      "url": "https://www.producthunt.com/products/seekflo",
-      "publishedAt": "2026-12-08T10:42:22-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1350573",
+      "title": "Nano Banana 3",
+      "url": "https://www.producthunt.com/products/nano-banana-3-6",
+      "publishedAt": "2026-12-09T03:22:58-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1348626",
-      "title": "Trigger.dev: Agent observability",
-      "url": "https://www.producthunt.com/products/trigger-dev",
-      "publishedAt": "2026-12-08T10:42:22-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1344932",
+      "title": "ReleaseBase",
+      "url": "https://www.producthunt.com/products/releasebase-2",
+      "publishedAt": "2026-12-09T03:29:59-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1340602",
-      "title": "Fish Audio Transcribe Stream 2",
-      "url": "https://www.producthunt.com/products/fish-speech",
-      "publishedAt": "2026-12-08T10:40:32-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1335977",
+      "title": "kitvas",
+      "url": "https://www.producthunt.com/products/kitvas",
+      "publishedAt": "2026-12-09T03:23:22-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1346538",
-      "title": "Makelead",
-      "url": "https://www.producthunt.com/products/makelead",
-      "publishedAt": "2026-12-08T10:43:08-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1340782",
+      "title": "Viktor Jobs",
+      "url": "https://www.producthunt.com/products/viktor",
+      "publishedAt": "2026-12-09T03:36:25-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1257550",
-      "title": "Triagic",
-      "url": "https://www.producthunt.com/products/triagic",
-      "publishedAt": "2026-12-08T06:45:49-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1348858",
+      "title": "Little Snitch 7",
+      "url": "https://www.producthunt.com/products/launchbar-6",
+      "publishedAt": "2026-12-09T03:34:08-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1331860",
-      "title": "Sonura 1.0",
-      "url": "https://www.producthunt.com/products/sonura",
-      "publishedAt": "2026-12-08T09:58:58-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1350952",
+      "title": "Canva Cora",
+      "url": "https://www.producthunt.com/products/canva",
+      "publishedAt": "2026-12-09T03:33:04-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1348356",
-      "title": "Mito Health",
-      "url": "https://www.producthunt.com/products/mito-health",
-      "publishedAt": "2026-12-08T08:09:50-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1350659",
+      "title": "Termi",
+      "url": "https://www.producthunt.com/products/termi-3",
+      "publishedAt": "2026-12-09T03:15:20-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
