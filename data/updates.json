@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:38:43.250820+00:00",
+  "updatedAt": "2026-12-10T03:18:01.142445+00:00",
   "items": [
     {
       "id": "tag:github.com,2008:Repository/658928958/v0.40.22-rc1",
@@ -102,6 +102,16 @@
       "why": "Useful for private local AI experimentation and open models."
     },
     {
+      "id": "tag:github.com,2008:Repository/552661142/langchain-core==1.9.3",
+      "title": "langchain-core==1.9.3",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3",
+      "publishedAt": "2026-12-09T19:30:10Z",
+      "source": "LangChain",
+      "kind": "AI development",
+      "purpose": "Build assistants, agents and RAG applications.",
+      "why": "Useful for developers building AI products."
+    },
+    {
       "id": "tag:github.com,2008:Repository/552661142/langchain==1.5.3",
       "title": "langchain==1.5.3",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3",
@@ -186,16 +196,6 @@
       "title": "langchain-openai==1.8.6",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
       "publishedAt": "2026-12-03T16:59:41Z",
-      "source": "LangChain",
-      "kind": "AI development",
-      "purpose": "Build assistants, agents and RAG applications.",
-      "why": "Useful for developers building AI products."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/552661142/langchain-core==1.9.0",
-      "title": "langchain-core==1.9.0",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
-      "publishedAt": "2026-12-04T20:27:17Z",
       "source": "LangChain",
       "kind": "AI development",
       "purpose": "Build assistants, agents and RAG applications.",
@@ -302,6 +302,16 @@
       "why": "Useful for anyone working with open models."
     },
     {
+      "id": "tag:github.com,2008:Repository/589831718/v0.48.0",
+      "title": "v0.48.0",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
+      "publishedAt": "2026-12-09T20:37:32Z",
+      "source": "ComfyUI",
+      "kind": "Image workflows",
+      "purpose": "Create controlled node-based image-generation workflows.",
+      "why": "Useful for advanced Stable Diffusion users."
+    },
+    {
       "id": "tag:github.com,2008:Repository/589831718/v0.47.5",
       "title": "v0.47.5",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5",
@@ -386,16 +396,6 @@
       "title": "v0.46.2",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.2",
       "publishedAt": "2026-11-20T21:58:18Z",
-      "source": "ComfyUI",
-      "kind": "Image workflows",
-      "purpose": "Create controlled node-based image-generation workflows.",
-      "why": "Useful for advanced Stable Diffusion users."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/589831718/v0.46.1",
-      "title": "v0.46.1",
-      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.1",
-      "publishedAt": "2026-11-19T21:33:50Z",
       "source": "ComfyUI",
       "kind": "Image workflows",
       "purpose": "Create controlled node-based image-generation workflows.",
@@ -502,6 +502,16 @@
       "why": "Useful for people who use Ollama or self-hosted models."
     },
     {
+      "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev2",
+      "title": "v1.15.0.dev2",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev2",
+      "publishedAt": "2026-12-10T00:29:13Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
       "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev1",
       "title": "v1.15.0.dev1",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev1",
@@ -586,16 +596,6 @@
       "title": "v1.14.0.dev47",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev47",
       "publishedAt": "2026-12-04T00:35:00Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/599320067/v1.14.0.dev46",
-      "title": "v1.14.0.dev46",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev46",
-      "publishedAt": "2026-12-03T05:10:27Z",
       "source": "Langflow",
       "kind": "Visual AI builder",
       "purpose": "Create AI flows visually and connect components.",
@@ -802,30 +802,50 @@
       "why": "Useful for search and Q&A over documents or databases."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1336292",
-      "title": "Blutui",
-      "url": "https://www.producthunt.com/products/blutui",
-      "publishedAt": "2026-12-09T03:31:20-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1350659",
+      "title": "Termi",
+      "url": "https://www.producthunt.com/products/termi-3",
+      "publishedAt": "2026-12-09T17:31:46-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1310522",
-      "title": "Switch AI",
-      "url": "https://www.producthunt.com/products/switch-11",
-      "publishedAt": "2026-12-09T03:37:47-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1345665",
+      "title": "Nekomi",
+      "url": "https://www.producthunt.com/products/nekomi",
+      "publishedAt": "2026-12-09T16:30:51-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1341331",
-      "title": "Haiva Companion",
-      "url": "https://www.producthunt.com/products/haiva",
-      "publishedAt": "2026-12-09T03:26:30-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1350926",
+      "title": "ForeverLink",
+      "url": "https://www.producthunt.com/products/foreverlink",
+      "publishedAt": "2026-12-09T15:26:29-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1348246",
+      "title": "agent-bridge",
+      "url": "https://www.producthunt.com/products/agent-bridge-3",
+      "publishedAt": "2026-12-09T17:31:02-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1350952",
+      "title": "Cora by Canva",
+      "url": "https://www.producthunt.com/products/canva",
+      "publishedAt": "2026-12-09T19:08:41-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -835,27 +855,7 @@
       "id": "tag:www.producthunt.com,2005:Post/1350573",
       "title": "Nano Banana 3",
       "url": "https://www.producthunt.com/products/nano-banana-3-6",
-      "publishedAt": "2026-12-09T03:22:58-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1344932",
-      "title": "ReleaseBase",
-      "url": "https://www.producthunt.com/products/releasebase-2",
-      "publishedAt": "2026-12-09T03:29:59-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1335977",
-      "title": "kitvas",
-      "url": "https://www.producthunt.com/products/kitvas",
-      "publishedAt": "2026-12-09T03:23:22-08:00",
+      "publishedAt": "2026-12-09T19:10:13-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -865,37 +865,37 @@
       "id": "tag:www.producthunt.com,2005:Post/1340782",
       "title": "Viktor Jobs",
       "url": "https://www.producthunt.com/products/viktor",
-      "publishedAt": "2026-12-09T03:36:25-08:00",
+      "publishedAt": "2026-12-09T19:07:01-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1348858",
-      "title": "Little Snitch 7",
-      "url": "https://www.producthunt.com/products/launchbar-6",
-      "publishedAt": "2026-12-09T03:34:08-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1350899",
+      "title": "Solid",
+      "url": "https://www.producthunt.com/products/solid-3",
+      "publishedAt": "2026-12-09T19:15:49-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1350952",
-      "title": "Canva Cora",
-      "url": "https://www.producthunt.com/products/canva",
-      "publishedAt": "2026-12-09T03:33:04-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1310522",
+      "title": "Switch AI",
+      "url": "https://www.producthunt.com/products/switch-11",
+      "publishedAt": "2026-12-09T19:15:48-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1350659",
-      "title": "Termi",
-      "url": "https://www.producthunt.com/products/termi-3",
-      "publishedAt": "2026-12-09T03:15:20-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1342584",
+      "title": "Context Link",
+      "url": "https://www.producthunt.com/products/context-link",
+      "publishedAt": "2026-12-09T18:56:13-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
