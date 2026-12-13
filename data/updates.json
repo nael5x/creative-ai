@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:43:34.000805+00:00",
+  "updatedAt": "2026-12-13T04:38:22.925231+00:00",
   "items": [
     {
       "id": "tag:github.com,2008:Repository/658928958/v0.40.22",
@@ -505,7 +505,7 @@
       "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev4",
       "title": "v1.15.0.dev4",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev4",
-      "publishedAt": "2026-12-12T00:28:18Z",
+      "publishedAt": "2026-12-13T00:30:52Z",
       "source": "Langflow",
       "kind": "Visual AI builder",
       "purpose": "Create AI flows visually and connect components.",
@@ -802,30 +802,80 @@
       "why": "Useful for search and Q&A over documents or databases."
     },
     {
+      "id": "tag:www.producthunt.com,2005:Post/1343842",
+      "title": "Wenya",
+      "url": "https://www.producthunt.com/products/wenya",
+      "publishedAt": "2026-12-12T19:25:34-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1319934",
+      "title": "ScreenFit",
+      "url": "https://www.producthunt.com/products/screenfit",
+      "publishedAt": "2026-12-12T19:21:05-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1329953",
+      "title": "Veinote",
+      "url": "https://www.producthunt.com/products/veinote",
+      "publishedAt": "2026-12-12T19:05:43-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1348962",
+      "title": "ScreenRide for Tesla",
+      "url": "https://www.producthunt.com/products/screenride-for-tesla",
+      "publishedAt": "2026-12-12T19:05:56-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
       "id": "tag:www.producthunt.com,2005:Post/1331916",
       "title": "Tappla",
       "url": "https://www.producthunt.com/products/tappla",
-      "publishedAt": "2026-12-12T01:40:48-08:00",
+      "publishedAt": "2026-12-12T20:26:27-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1356662",
-      "title": "GPT-6.3 Astra",
-      "url": "https://www.producthunt.com/products/openai",
-      "publishedAt": "2026-12-12T01:36:15-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1350740",
+      "title": "Pocket Clear",
+      "url": "https://www.producthunt.com/products/pocket-clear-2",
+      "publishedAt": "2026-12-12T20:35:05-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1357161",
-      "title": "POKO",
-      "url": "https://www.producthunt.com/products/poko",
-      "publishedAt": "2026-12-12T01:27:10-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1331860",
+      "title": "Sonura 1.0",
+      "url": "https://www.producthunt.com/products/sonura",
+      "publishedAt": "2026-12-12T20:26:27-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1347981",
+      "title": "Zetdva",
+      "url": "https://www.producthunt.com/products/zetdva",
+      "publishedAt": "2026-12-12T14:54:30-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -835,57 +885,7 @@
       "id": "tag:www.producthunt.com,2005:Post/1346463",
       "title": "Floodlight",
       "url": "https://www.producthunt.com/products/floodlight",
-      "publishedAt": "2026-12-12T01:24:29-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1346968",
-      "title": "Hipshot",
-      "url": "https://www.producthunt.com/products/hipshot",
-      "publishedAt": "2026-12-12T01:12:28-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1355076",
-      "title": "Weaver",
-      "url": "https://www.producthunt.com/products/weaver-5",
-      "publishedAt": "2026-12-12T01:40:04-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1356257",
-      "title": "SoloRiff",
-      "url": "https://www.producthunt.com/products/soloriff",
-      "publishedAt": "2026-12-12T01:21:28-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1356260",
-      "title": "Roma",
-      "url": "https://www.producthunt.com/products/roma-2",
-      "publishedAt": "2026-12-12T01:31:06-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1297079",
-      "title": "Tabifai",
-      "url": "https://www.producthunt.com/products/tabifai",
-      "publishedAt": "2026-12-12T01:41:02-08:00",
+      "publishedAt": "2026-12-12T20:26:26-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -895,7 +895,7 @@
       "id": "tag:www.producthunt.com,2005:Post/1348816",
       "title": "PdfMaker",
       "url": "https://www.producthunt.com/products/pdfmaker",
-      "publishedAt": "2026-12-12T01:33:31-08:00",
+      "publishedAt": "2026-12-12T20:26:27-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
