@@ -5032,6 +5032,17 @@
       "reviewedAt": "2026-10-31",
       "userValue": "For AEs, BDRs, sales leaders, CSMs and ABM marketers who need account-specific content and follow-up without waiting on design or marketing. Free plan: up to 5 team members and 5 daily credits (up to 30/month) per seat. Business: $50/month with 50 credits/month, unlimited team members, custom subdomain and expanded routines/projects; Enterprise starts at $40,000/year with SSO, custom limits and implementation support. Mutiny retired its earlier website-personalization/visitor A/B-testing product in April 2026; current Mutiny generates deal-specific assets and automates sales workflows rather than changing variants on an existing website. Meeting, email and CRM integrations require scoped access; generated outputs are drafts for review.",
       "decision": "accepted"
+    },
+    {
+      "name": "Ask DeedArc",
+      "officialUrl": "https://deedarc.com/",
+      "evidenceUrls": [
+        "https://deedarc.com/",
+        "https://deedarc.com/help/"
+      ],
+      "reviewedAt": "2026-12-08",
+      "userValue": "Helps company directors and property investors understand bridging finance for investment or commercial property before starting an application.",
+      "decision": "accepted"
     }
   ],
   "lastAuditFixesAt": "2026-10-31",
