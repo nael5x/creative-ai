@@ -1,11 +1,41 @@
 {
-  "updatedAt": "2026-12-17T22:13:46.761266+00:00",
+  "updatedAt": "2026-12-18T05:35:00.798258+00:00",
   "items": [
     {
-      "id": "tag:github.com,2008:Repository/658928958/v0.40.24-rc0",
+      "id": "tag:github.com,2008:Repository/658928958/v0.40.24",
       "title": "v0.40.24",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+      "publishedAt": "2026-12-18T01:35:11Z",
+      "source": "Ollama",
+      "kind": "Local models",
+      "purpose": "Run AI models locally and manage supported cloud models.",
+      "why": "Useful for private local AI experimentation and open models."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/658928958/v0.40.24-rc2",
+      "title": "v0.40.24",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+      "publishedAt": "2026-12-18T02:19:08Z",
+      "source": "Ollama",
+      "kind": "Local models",
+      "purpose": "Run AI models locally and manage supported cloud models.",
+      "why": "Useful for private local AI experimentation and open models."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/658928958/v0.40.24-rc1",
+      "title": "v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
+      "publishedAt": "2026-12-18T00:39:27Z",
+      "source": "Ollama",
+      "kind": "Local models",
+      "purpose": "Run AI models locally and manage supported cloud models.",
+      "why": "Useful for private local AI experimentation and open models."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/658928958/v0.40.24-rc0",
+      "title": "v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
-      "publishedAt": "2026-12-17T22:05:01Z",
+      "publishedAt": "2026-12-17T20:00:19Z",
       "source": "Ollama",
       "kind": "Local models",
       "purpose": "Run AI models locally and manage supported cloud models.",
@@ -72,34 +102,14 @@
       "why": "Useful for private local AI experimentation and open models."
     },
     {
-      "id": "tag:github.com,2008:Repository/658928958/v0.40.22",
-      "title": "v0.40.22",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-      "publishedAt": "2026-12-11T15:53:01Z",
-      "source": "Ollama",
-      "kind": "Local models",
-      "purpose": "Run AI models locally and manage supported cloud models.",
-      "why": "Useful for private local AI experimentation and open models."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/658928958/v0.40.22-rc2",
-      "title": "v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2",
-      "publishedAt": "2026-12-10T23:47:56Z",
-      "source": "Ollama",
-      "kind": "Local models",
-      "purpose": "Run AI models locally and manage supported cloud models.",
-      "why": "Useful for private local AI experimentation and open models."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/658928958/v0.40.22-rc1",
-      "title": "v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182)",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
-      "publishedAt": "2026-12-08T04:56:11Z",
-      "source": "Ollama",
-      "kind": "Local models",
-      "purpose": "Run AI models locally and manage supported cloud models.",
-      "why": "Useful for private local AI experimentation and open models."
+      "id": "tag:github.com,2008:Repository/552661142/langchain-openai==1.8.11",
+      "title": "langchain-openai==1.8.11",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
+      "publishedAt": "2026-12-17T23:52:10Z",
+      "source": "LangChain",
+      "kind": "AI development",
+      "purpose": "Build assistants, agents and RAG applications.",
+      "why": "Useful for developers building AI products."
     },
     {
       "id": "tag:github.com,2008:Repository/552661142/langchain-openai==1.8.10",
@@ -186,16 +196,6 @@
       "title": "langchain==1.6.0",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
       "publishedAt": "2026-12-10T21:20:08Z",
-      "source": "LangChain",
-      "kind": "AI development",
-      "purpose": "Build assistants, agents and RAG applications.",
-      "why": "Useful for developers building AI products."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/552661142/langchain-core==1.9.3",
-      "title": "langchain-core==1.9.3",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3",
-      "publishedAt": "2026-12-09T19:30:10Z",
       "source": "LangChain",
       "kind": "AI development",
       "purpose": "Build assistants, agents and RAG applications.",
@@ -402,6 +402,16 @@
       "why": "Useful for advanced Stable Diffusion users."
     },
     {
+      "id": "tag:github.com,2008:Repository/701547123/v0.14.2",
+      "title": "v0.14.2",
+      "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.2",
+      "publishedAt": "2026-12-18T01:23:38Z",
+      "source": "Open WebUI",
+      "kind": "Local AI UI",
+      "purpose": "Use local or remote AI models in a browser interface.",
+      "why": "Useful for people who use Ollama or self-hosted models."
+    },
+    {
       "id": "tag:github.com,2008:Repository/701547123/v0.14.1",
       "title": "v0.14.1",
       "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.1",
@@ -492,14 +502,14 @@
       "why": "Useful for people who use Ollama or self-hosted models."
     },
     {
-      "id": "tag:github.com,2008:Repository/701547123/v0.12.4",
-      "title": "v0.12.4",
-      "url": "https://github.com/open-webui/open-webui/releases/tag/v0.12.4",
-      "publishedAt": "2026-10-25T08:07:13Z",
-      "source": "Open WebUI",
-      "kind": "Local AI UI",
-      "purpose": "Use local or remote AI models in a browser interface.",
-      "why": "Useful for people who use Ollama or self-hosted models."
+      "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev9",
+      "title": "v1.15.0.dev9",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev9",
+      "publishedAt": "2026-12-18T00:22:21Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
     },
     {
       "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev8",
@@ -586,16 +596,6 @@
       "title": "v1.15.0.dev1",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev1",
       "publishedAt": "2026-12-09T05:04:05Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev0",
-      "title": "v1.15.0.dev0",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev0",
-      "publishedAt": "2026-12-09T00:24:09Z",
       "source": "Langflow",
       "kind": "Visual AI builder",
       "purpose": "Create AI flows visually and connect components.",
@@ -802,40 +802,10 @@
       "why": "Useful for search and Q&A over documents or databases."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1365450",
-      "title": "Clueso AI",
-      "url": "https://www.producthunt.com/products/clueso",
-      "publishedAt": "2026-12-17T14:03:55-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1366611",
-      "title": "Search Everything by Context.dev",
-      "url": "https://www.producthunt.com/products/context-dev",
-      "publishedAt": "2026-12-17T13:23:46-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1364391",
-      "title": "Vocci",
-      "url": "https://www.producthunt.com/products/vocci",
-      "publishedAt": "2026-12-17T13:56:03-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1366436",
-      "title": "Hermes Mobile",
-      "url": "https://www.producthunt.com/products/hermes-4",
-      "publishedAt": "2026-12-17T13:10:33-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1348048",
+      "title": "LayerPx",
+      "url": "https://www.producthunt.com/products/layer-4",
+      "publishedAt": "2026-12-17T21:33:03-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -845,7 +815,47 @@
       "id": "tag:www.producthunt.com,2005:Post/1364719",
       "title": "Aina Ring",
       "url": "https://www.producthunt.com/products/dune-4",
-      "publishedAt": "2026-12-17T14:04:52-08:00",
+      "publishedAt": "2026-12-17T21:34:14-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1360323",
+      "title": "Infino for OpenSearch",
+      "url": "https://www.producthunt.com/products/infino-ai",
+      "publishedAt": "2026-12-17T21:29:00-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1365295",
+      "title": "Gemini Decision 2",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "publishedAt": "2026-12-17T21:33:45-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1364391",
+      "title": "Vocci",
+      "url": "https://www.producthunt.com/products/vocci",
+      "publishedAt": "2026-12-17T21:31:17-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1363289",
+      "title": "Maptera",
+      "url": "https://www.producthunt.com/products/maptera",
+      "publishedAt": "2026-12-17T19:44:20-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -855,47 +865,37 @@
       "id": "tag:www.producthunt.com,2005:Post/1365673",
       "title": "Mailspring 2.0",
       "url": "https://www.producthunt.com/products/mailspring",
-      "publishedAt": "2026-12-17T13:21:59-08:00",
+      "publishedAt": "2026-12-17T20:57:28-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1354525",
-      "title": "Security Testing for Replit, Claude Code",
-      "url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
-      "publishedAt": "2026-12-17T13:10:34-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1364606",
+      "title": "SideChime",
+      "url": "https://www.producthunt.com/products/sidechime",
+      "publishedAt": "2026-12-17T21:07:18-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1366819",
-      "title": "Gemini Live 1 & Gemini Live Duplex 1",
-      "url": "https://www.producthunt.com/products/google",
-      "publishedAt": "2026-12-17T13:10:35-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1356803",
+      "title": "Vibe Buddy",
+      "url": "https://www.producthunt.com/products/vibe-buddy",
+      "publishedAt": "2026-12-17T20:11:52-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1362899",
-      "title": "Bug Scouts",
-      "url": "https://www.producthunt.com/products/qa-tech",
-      "publishedAt": "2026-12-17T13:10:34-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1365820",
-      "title": "Caramel-2",
-      "url": "https://www.producthunt.com/products/caramel-2-3",
-      "publishedAt": "2026-12-17T13:10:35-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1353352",
+      "title": "Plumbline",
+      "url": "https://www.producthunt.com/products/plumbline",
+      "publishedAt": "2026-12-17T21:21:07-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
