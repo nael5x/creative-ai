@@ -5032,6 +5032,19 @@
       "reviewedAt": "2026-10-31",
       "userValue": "For AEs, BDRs, sales leaders, CSMs and ABM marketers who need account-specific content and follow-up without waiting on design or marketing. Free plan: up to 5 team members and 5 daily credits (up to 30/month) per seat. Business: $50/month with 50 credits/month, unlimited team members, custom subdomain and expanded routines/projects; Enterprise starts at $40,000/year with SSO, custom limits and implementation support. Mutiny retired its earlier website-personalization/visitor A/B-testing product in April 2026; current Mutiny generates deal-specific assets and automates sales workflows rather than changing variants on an existing website. Meeting, email and CRM integrations require scoped access; generated outputs are drafts for review.",
       "decision": "accepted"
+    },
+    {
+      "name": "Health Vietnam",
+      "officialUrl": "https://github.com/healthvietnam/healthvietnam.com",
+      "evidenceUrls": [
+        "https://github.com/healthvietnam/healthvietnam.com",
+        "https://github.com/healthvietnam/healthvietnam.com/blob/main/HEALTH-CALCULATORS.md",
+        "https://healthvietnam.com/mcp",
+        "https://healthvietnam.com/.well-known/mcp.json"
+      ],
+      "reviewedAt": "2026-12-18",
+      "userValue": "For AI agents, developers, and readers looking for evidence-cited multilingual medical reference content, 5 installable Agent Skills (SKILL.md), a zero-auth Remote MCP endpoint (https://healthvietnam.com/mcp), and 16 free WHO Asia-Pacific clinical calculators across 15 languages; educational outputs do not replace clinical diagnosis or care.",
+      "decision": "accepted"
     }
   ],
   "lastAuditFixesAt": "2026-10-31",
