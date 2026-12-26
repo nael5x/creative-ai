@@ -1679,6 +1679,17 @@
       "decision": "accepted"
     },
     {
+      "name": "Shuka Planet",
+      "officialUrl": "https://shukaplanet.com/en/",
+      "evidenceUrls": [
+        "https://shukaplanet.com/en/",
+        "https://shukaplanet.com/llms.txt"
+      ],
+      "reviewedAt": "2026-12-26",
+      "userValue": "Free daily comparison of public ChatGPT Plus, Claude and Gemini subscription listings, labelled by delivery type and warranty terms, with open price data and payment-troubleshooting guides; operator's own listings are labelled separately and ranked by price.",
+      "decision": "accepted"
+    },
+    {
       "name": "Sider",
       "officialUrl": "https://sider.ai/",
       "evidenceUrls": [
