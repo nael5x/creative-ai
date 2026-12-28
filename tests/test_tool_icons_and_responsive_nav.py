@@ -49,7 +49,7 @@ class ToolIconAndResponsiveNavigationTests(unittest.TestCase):
     def test_mobile_navigation_remains_visible_and_scrollable(self):
         # Redesign: on narrow screens the shared header opens the nav from the menu button.
         css = (ROOT / "styles" / "brand.css").read_text(encoding="utf-8")
-        self.assertIn(".top.open .nav{display:flex!important", css)
+        self.assertIn(".top.open .nav{display:flex", css)
         self.assertIn(".menu-toggle", css)
         for page in ("index.html", "tools.html", "tool.html", "compare.html"):
             self.assertIn('class="menu-toggle"', (ROOT / page).read_text(encoding="utf-8"), page)

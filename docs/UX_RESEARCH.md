@@ -2,6 +2,8 @@
 
 Reviewed: 2026-10-31
 
+> Update, 2026-12-28: the visual identity has changed since this review. The site now uses the blue, navy and paper identity in `styles/brand.css` (pull requests #149, #150, #151). The notes below about the graphite-and-mint look are kept as history; the product direction and research still apply.
+
 ## Product direction
 
 Creative AI should feel like a calm, useful decision tool—not a noisy leaderboard. The primary journey is: describe the task or search by name; narrow by category, access model and evidence-backed capabilities; open a useful profile, compare options or explore alternatives; then save a personal stack without an account.

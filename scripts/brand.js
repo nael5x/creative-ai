@@ -253,6 +253,9 @@
     document.querySelectorAll("[data-open-search]").forEach(b => b.setAttribute("aria-label", c.search));
     document.querySelectorAll(".menu-toggle").forEach(b => b.setAttribute("aria-label", c.menu));
     document.querySelectorAll("[data-en][data-ar]").forEach(el => { el.textContent = el.dataset[l]; });
+    const bt = document.body.dataset[l === "ar" ? "titleAr" : "titleEn"]; if (bt) document.title = bt;
+    document.querySelectorAll("[data-label-en][data-label-ar]").forEach(el => el.setAttribute("aria-label", el.dataset[l === "ar" ? "labelAr" : "labelEn"]));
+    input.setAttribute("aria-label", COPY[l].label);
     document.querySelectorAll("a[data-keep-lang]").forEach(a => { const u = new URL(a.getAttribute("href"), location.href); u.searchParams.set("lang", l); a.href = u.pathname.split("/").pop() + u.search; });
     if (pal.classList.contains("on")) render();
   };

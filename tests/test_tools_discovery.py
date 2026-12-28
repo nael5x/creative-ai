@@ -81,7 +81,9 @@ class ToolsDiscoveryContractTests(unittest.TestCase):
         self.assertIn("styles/brand.css", DETAIL)
         self.assertNotIn("styles/design-system.css", DETAIL)
         self.assertIn("styles/catalog.css", DETAIL)
-        self.assertIn("var(--accent)", CATALOG_CSS)
+        # Cleanup pass: catalog.css carries layout only; colour lives in styles/brand.css.
+        self.assertNotRegex(CATALOG_CSS, r"#[0-9a-fA-F]{3,6}\b")
+        self.assertNotIn("!important", CATALOG_CSS)
         self.assertNotIn("#8b5cf6", CATALOG_CSS.lower())
 
 
