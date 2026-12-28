@@ -5,19 +5,21 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Submit a Tool — Creative AI</title>
   <meta name="description" content="Suggest a useful, verifiable AI tool or correction for the Creative AI maintained catalog.">
-  <link rel="stylesheet" href="styles/design-system.css">
   <link rel="stylesheet" href="styles/discovery-hub.css">
-  <link rel="stylesheet" href="styles/creative-ai-theme.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="fonts/dg-rafah.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles/brand.css">
 </head>
-<body class="discovery-redesign">
+<body class="discovery-redesign brand-pages">
 <main class="wrap discovery-page">
   <header class="top">
-    <a class="brand" href="./"><span class="brand-mark">&lt;/&gt;</span><span>Creative AI</span></a>
-    <nav class="nav" aria-label="Primary"><a href="tools.html" id="navTools">Tools</a><a href="categories.html" id="navCategories">Categories</a><a href="updates.html" id="navUpdates">Updates</a><a href="quality.html" id="navQuality">Quality</a><a href="submit.html" aria-current="page" id="navSubmit">Submit</a></nav>
-    <div class="actions"><a class="btn github" href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a><button class="lang" id="lang" type="button">العربية</button></div>
+    <a class="brand" href="./" data-keep-lang>Creative <b>AI</b></a>
+    <nav class="nav" aria-label="Primary"><a id="navTools" href="tools.html">Tools</a><a id="navCategories" href="categories.html">Categories</a><a href="recommend.html" data-keep-lang data-en="Finder" data-ar="مساعد الاختيار">Finder</a><a href="compare.html" data-keep-lang data-en="Compare" data-ar="مقارنة">Compare</a><a href="stack.html" data-keep-lang data-en="My Stack" data-ar="مجموعتي">My Stack</a><a id="navUpdates" href="updates.html">Updates</a><a id="navQuality" href="quality.html" hidden>Quality</a><a id="navSubmit" href="submit.html" hidden>Submit</a></nav>
+    <div class="actions"><button class="search-open" type="button" data-open-search aria-label="Search the catalog"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><kbd>Ctrl K</kbd></button><a class="btn github" href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a><button class="lang" id="lang" type="button">العربية</button><button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
   </header>
 
-  <section class="discovery-hero">
+  <section class="discovery-hero page-hero bleed">
     <div class="eyebrow" id="eyebrow">REVIEWED CATALOG</div>
     <h1 id="title">Suggest something worth keeping.</h1>
     <p id="intro">Submissions open a transparent GitHub issue for review. An official source and concrete user value are required; submission never means automatic inclusion.</p>
@@ -47,6 +49,7 @@
       <div class="submit-actions"><a class="btn" id="qualityLink" href="quality.html">See reviewed tools</a><a class="btn" id="policyLink" href="https://github.com/nael5x/creative-ai/blob/main/docs/CATALOG_QUALITY_POLICY.md" target="_blank" rel="noopener noreferrer">Quality policy ↗</a></div>
     </aside>
   </section>
+  <footer class="footer bleed"><div class="footer-grid"><div><strong>Creative AI</strong> — <span data-en="Open source. Built for useful decisions." data-ar="مفتوح المصدر. مبني لقرارات مفيدة.">Open source. Built for useful decisions.</span></div><div class="footer-links"><a href="./" data-keep-lang data-en="Home" data-ar="الرئيسية">Home</a><a href="tools.html" data-keep-lang data-en="Tools" data-ar="الأدوات">Tools</a><a href="categories.html" data-keep-lang data-en="Categories" data-ar="التصنيفات">Categories</a><a href="new.html" data-keep-lang data-en="New" data-ar="جديد">New</a><a href="updates.html" data-keep-lang data-en="Updates" data-ar="التحديثات">Updates</a><a href="alternatives.html" data-keep-lang data-en="Alternatives" data-ar="البدائل">Alternatives</a><a href="quality.html" data-keep-lang data-en="Quality" data-ar="الجودة">Quality</a><a href="submit.html" data-keep-lang data-en="Suggest a tool" data-ar="اقترح أداة">Suggest a tool</a><a href="about.html" data-keep-lang data-en="About" data-ar="عن المشروع">About</a><a href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub</a></div></div><div class="giant" aria-hidden="true">Creative AI</div></footer>
 </main>
 <script>
 const copy={
@@ -59,5 +62,5 @@ $("lang").onclick=()=>{lang=lang==="en"?"ar":"en";apply()};
 $("submitForm").onsubmit=e=>{e.preventDefault();const type=$("type").value,name=$("toolName").value.trim(),url=$("toolUrl").value.trim(),category=$("category").value.trim()||"Not specified",availability=$("availability").value,description=$("description").value.trim(),userValue=$("userValue").value.trim(),evidence=$("evidence").value.trim();const title=`[Catalog ${type === "correction" ? "correction" : "submission"}] ${name}`;const body=`## Request type\n${type === "correction" ? "Correction" : "New tool"}\n\n## Tool name\n${name}\n\n## Official URL\n${url}\n\n## Category\n${category}\n\n## Availability\n${availability}\n\n## Short factual description\n${description}\n\n## Concrete user value / correction reason\n${userValue}\n\n## Official verification source(s)\n${evidence}\n\n## Quality checklist\n- [ ] The URL is the canonical official product/project URL.\n- [ ] The evidence is first-party (official docs/site/repository), not only a third-party directory.\n- [ ] AI is a real first-class capability of the product.\n- [ ] The product/project is currently usable or meaningfully maintained.\n- [ ] The submission explains a concrete user workflow or correction.\n- [ ] I understand submission does not guarantee inclusion.`;const issue=`https://github.com/nael5x/creative-ai/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;window.open(issue,"_blank","noopener,noreferrer")};
 apply();
 </script>
-<script src="scripts/creative-ai-effects.js" defer></script>
+<script src="scripts/brand.js" defer></script>
 </body></html>

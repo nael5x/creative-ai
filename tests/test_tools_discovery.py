@@ -75,10 +75,11 @@ class ToolsDiscoveryContractTests(unittest.TestCase):
         self.assertIn("Add to My Stack", DETAIL)
 
     def test_discovery_pages_share_developer_studio_visual_language(self):
-        # Redesign phase 1: the tools page moved to the brand layer; the detail page follows in phase 2.
+        # Redesign: the tools page (phase 1) and the detail page (phase 2) use the brand layer.
         self.assertIn("styles/brand.css", TOOLS)
         self.assertNotIn("styles/catalog.css", TOOLS)
-        self.assertIn("styles/design-system.css", DETAIL)
+        self.assertIn("styles/brand.css", DETAIL)
+        self.assertNotIn("styles/design-system.css", DETAIL)
         self.assertIn("styles/catalog.css", DETAIL)
         self.assertIn("var(--accent)", CATALOG_CSS)
         self.assertNotIn("#8b5cf6", CATALOG_CSS.lower())

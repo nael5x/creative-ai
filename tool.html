@@ -5,19 +5,21 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Tool details — Creative AI</title>
   <meta name="description" content="Practical details, verified facts, provenance, related tools, alternatives and comparison actions for a Creative AI catalog entry.">
-  <link rel="stylesheet" href="styles/design-system.css">
   <link rel="stylesheet" href="styles/catalog.css">
-  <link rel="stylesheet" href="styles/creative-ai-theme.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="fonts/dg-rafah.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles/brand.css">
 </head>
-<body class="catalog-redesign">
+<body class="catalog-redesign brand-pages">
 <main class="wrap">
   <header class="top">
-    <a class="brand" href="./"><span class="brand-mark">&lt;/&gt;</span><span>Creative AI</span></a>
-    <nav class="nav"><a id="toolsNav" href="tools.html">Tools</a><a id="categoriesNav" href="categories.html">Categories</a><a id="compareNav" href="compare.html?lang=en">Compare</a><a id="altNav" href="alternatives.html?lang=en">Alternatives</a><a id="stackNav" href="stack.html?lang=en">My Stack</a></nav>
-    <div class="actions"><a class="btn github" href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a><button class="lang" id="lang" type="button">العربية</button></div>
+    <a class="brand" href="./" data-keep-lang>Creative <b>AI</b></a>
+    <nav class="nav" aria-label="Primary"><a id="toolsNav" href="tools.html">Tools</a><a id="categoriesNav" href="categories.html">Categories</a><a href="recommend.html" data-keep-lang data-en="Finder" data-ar="مساعد الاختيار">Finder</a><a id="compareNav" href="compare.html?lang=en">Compare</a><a id="stackNav" href="stack.html?lang=en">My Stack</a><a href="updates.html" data-keep-lang data-en="Updates" data-ar="التحديثات">Updates</a><a id="altNav" href="alternatives.html?lang=en" hidden>Alternatives</a></nav>
+    <div class="actions"><button class="search-open" type="button" data-open-search aria-label="Search the catalog"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><kbd>Ctrl K</kbd></button><a class="btn github" href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a><button class="lang" id="lang" type="button">العربية</button><button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
   </header>
 
-  <section class="tool-hero">
+  <section class="tool-hero page-hero bleed">
     <a class="tool-back" id="back" href="tools.html">← All tools</a>
     <div class="eyebrow" id="eyebrow">TOOL PROFILE</div>
     <div class="tool-identity"><div id="toolIcon" class="tool-identity-icon"></div><div class="tool-identity-copy"><h1 id="toolName">Loading…</h1>
@@ -60,6 +62,7 @@
   </section>
 
   <section class="related"><h2 id="relatedTitle">Related tools</h2><div class="tool-grid" id="related"></div></section>
+  <footer class="footer bleed"><div class="footer-grid"><div><strong>Creative AI</strong> — <span data-en="Open source. Built for useful decisions." data-ar="مفتوح المصدر. مبني لقرارات مفيدة.">Open source. Built for useful decisions.</span></div><div class="footer-links"><a href="./" data-keep-lang data-en="Home" data-ar="الرئيسية">Home</a><a href="tools.html" data-keep-lang data-en="Tools" data-ar="الأدوات">Tools</a><a href="categories.html" data-keep-lang data-en="Categories" data-ar="التصنيفات">Categories</a><a href="new.html" data-keep-lang data-en="New" data-ar="جديد">New</a><a href="updates.html" data-keep-lang data-en="Updates" data-ar="التحديثات">Updates</a><a href="alternatives.html" data-keep-lang data-en="Alternatives" data-ar="البدائل">Alternatives</a><a href="quality.html" data-keep-lang data-en="Quality" data-ar="الجودة">Quality</a><a href="submit.html" data-keep-lang data-en="Suggest a tool" data-ar="اقترح أداة">Suggest a tool</a><a href="about.html" data-keep-lang data-en="About" data-ar="عن المشروع">About</a><a href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub</a></div></div><div class="giant" aria-hidden="true">Creative AI</div></footer>
 </main>
 <script src="scripts/tool-icons.js"></script>
 <script>
@@ -87,5 +90,5 @@ function applyLanguage(){const t=copy[lang];document.documentElement.lang=lang;d
 $("lang").onclick=()=>{lang=lang==="en"?"ar":"en";applyLanguage()};$("stackAction").onclick=saveToStack;
 Promise.all([fetch("data/tools.json",{cache:"default"}),fetch("data/recommender.json",{cache:"default"}),fetch("data/recommender-fit.json",{cache:"default"}),fetch("data/tool-lifecycle.json",{cache:"default"}),fetch("data/verified-facts.json",{cache:"default"})]).then(async([a,b,c,d,e])=>{if(!a.ok||!b.ok||!c.ok||!d.ok||!e.ok)throw new Error("load failed");catalog=(await a.json()).filter(validTool);config=await b.json();fitMeta=await c.json();lifecycle=await d.json();verified=await e.json();const name=new URLSearchParams(location.search).get("tool")||"";selected=catalog.find(r=>r[0].toLowerCase()===name.toLowerCase())||null;applyLanguage()}).catch(()=>{$("toolName").textContent=copy[lang].missing;$("toolSummary").textContent=copy[lang].missingText;$("layout").hidden=true});
 </script>
-<script src="scripts/creative-ai-effects.js" defer></script>
+<script src="scripts/brand.js" defer></script>
 </body></html>

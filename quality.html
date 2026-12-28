@@ -5,20 +5,22 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Catalog Quality — Creative AI</title>
   <meta name="description" content="Browse Creative AI tools that have been manually reviewed against official first-party sources.">
-  <link rel="stylesheet" href="styles/design-system.css">
   <link rel="stylesheet" href="styles/catalog.css">
   <link rel="stylesheet" href="styles/discovery-hub.css">
-  <link rel="stylesheet" href="styles/creative-ai-theme.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="fonts/dg-rafah.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles/brand.css">
 </head>
-<body class="catalog-redesign">
+<body class="catalog-redesign brand-pages">
 <main class="wrap discovery-page">
   <header class="top">
-    <a class="brand" href="./"><span class="brand-mark">&lt;/&gt;</span><span>Creative AI</span></a>
-    <nav class="nav" aria-label="Primary"><a href="tools.html" id="navTools">Tools</a><a href="categories.html" id="navCategories">Categories</a><a href="new.html" id="navNew">New</a><a href="quality.html" aria-current="page" id="navQuality">Quality</a><a href="submit.html" id="navSubmit">Submit</a></nav>
-    <div class="actions"><a class="btn github" href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a><button class="lang" id="lang" type="button">العربية</button></div>
+    <a class="brand" href="./" data-keep-lang>Creative <b>AI</b></a>
+    <nav class="nav" aria-label="Primary"><a id="navTools" href="tools.html">Tools</a><a id="navCategories" href="categories.html">Categories</a><a href="recommend.html" data-keep-lang data-en="Finder" data-ar="مساعد الاختيار">Finder</a><a href="compare.html" data-keep-lang data-en="Compare" data-ar="مقارنة">Compare</a><a href="stack.html" data-keep-lang data-en="My Stack" data-ar="مجموعتي">My Stack</a><a href="updates.html" data-keep-lang data-en="Updates" data-ar="التحديثات">Updates</a><a id="navNew" href="new.html" hidden>New</a><a id="navQuality" href="quality.html" hidden>Quality</a><a id="navSubmit" href="submit.html" hidden>Submit</a></nav>
+    <div class="actions"><button class="search-open" type="button" data-open-search aria-label="Search the catalog"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><kbd>Ctrl K</kbd></button><a class="btn github" href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a><button class="lang" id="lang" type="button">العربية</button><button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
   </header>
 
-  <section class="category-detail-hero">
+  <section class="category-detail-hero page-hero bleed">
     <div class="eyebrow" id="eyebrow">OFFICIAL-SOURCE REVIEW</div>
     <h1 id="title">A smaller list you can trust more.</h1>
     <p id="intro">These tools were manually checked against first-party product pages, documentation or official source repositories. The rest of the catalog stays searchable while it is re-audited under the stricter quality policy.</p>
@@ -58,6 +60,7 @@
     <div><div class="eyebrow" id="methodEyebrow">HOW THIS WORKS</div><h2 id="methodTitle">Trust before scale.</h2></div>
     <p id="methodBody">Creative AI keeps the full maintained directory available for discovery, but a reviewed badge is earned only after checking an official source and confirming concrete user value. Legacy entries that have not been re-reviewed are labeled pending audit rather than being presented as verified. Tools that fail the policy are corrected or removed instead of being kept to preserve a large catalog number.</p>
   </section>
+  <footer class="footer bleed"><div class="footer-grid"><div><strong>Creative AI</strong> — <span data-en="Open source. Built for useful decisions." data-ar="مفتوح المصدر. مبني لقرارات مفيدة.">Open source. Built for useful decisions.</span></div><div class="footer-links"><a href="./" data-keep-lang data-en="Home" data-ar="الرئيسية">Home</a><a href="tools.html" data-keep-lang data-en="Tools" data-ar="الأدوات">Tools</a><a href="categories.html" data-keep-lang data-en="Categories" data-ar="التصنيفات">Categories</a><a href="new.html" data-keep-lang data-en="New" data-ar="جديد">New</a><a href="updates.html" data-keep-lang data-en="Updates" data-ar="التحديثات">Updates</a><a href="alternatives.html" data-keep-lang data-en="Alternatives" data-ar="البدائل">Alternatives</a><a href="quality.html" data-keep-lang data-en="Quality" data-ar="الجودة">Quality</a><a href="submit.html" data-keep-lang data-en="Suggest a tool" data-ar="اقترح أداة">Suggest a tool</a><a href="about.html" data-keep-lang data-en="About" data-ar="عن المشروع">About</a><a href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub</a></div></div><div class="giant" aria-hidden="true">Creative AI</div></footer>
 </main>
 <script src="scripts/tool-icons.js"></script>
 <script>
@@ -81,5 +84,5 @@ $("lang").onclick=()=>{lang=lang==="en"?"ar":"en";apply()};$("search").oninput=e
 Promise.all([fetch("data/tools.json",{cache:"default"}),fetch("data/catalog-quality.json",{cache:"default"})]).then(async([a,b])=>{if(!a.ok||!b.ok)throw new Error("load failed");catalog=await a.json();const manifest=await b.json();quality=manifest.tools||[];statusWatch=manifest.statusWatch||[];apply()}).catch(()=>{$("grid").innerHTML='<div class="submit-panel">Unable to load catalog quality data.</div>'});
 apply();
 </script>
-<script src="scripts/creative-ai-effects.js" defer></script>
+<script src="scripts/brand.js" defer></script>
 </body></html>

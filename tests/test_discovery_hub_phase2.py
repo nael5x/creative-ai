@@ -38,7 +38,7 @@ class DiscoveryHubPhaseTwoTests(unittest.TestCase):
         for page in (CATEGORIES, UPDATES, SUBMIT):
             self.assertIn('document.documentElement.dir=lang==="ar"?"rtl":"ltr"', page)
             self.assertIn("العربية", page)
-            self.assertIn("styles/design-system.css", page)
+            self.assertIn("styles/brand.css", page)  # redesign phase 2: brand layer replaces design-system.css
 
 
 if __name__ == "__main__":

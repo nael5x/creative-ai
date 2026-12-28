@@ -14,8 +14,11 @@ class ProductPageDesignTests(unittest.TestCase):
 
     def test_shared_skin_uses_developer_studio_tokens(self):
         css = (ROOT / "styles" / "product-pages.css").read_text(encoding="utf-8")
-        self.assertIn('design-system.css', css)
-        self.assertIn('--accent', (ROOT / "styles" / "design-system.css").read_text(encoding="utf-8"))
+        # Redesign phase 2: the base layer is styles/brand.css, loaded by each page, not an @import.
+        self.assertNotIn('@import url("./design-system.css")', css)
+        for page in PAGES:
+            self.assertIn('styles/brand.css', (ROOT / page).read_text(encoding="utf-8"), page)
+        self.assertIn('--accent', (ROOT / "styles" / "brand.css").read_text(encoding="utf-8"))
         self.assertIn('linear-gradient(rgba(120,148,156,.045)', css)
         self.assertNotIn('#8b5cf6', css.lower())
         self.assertNotIn('#ec4899', css.lower())
