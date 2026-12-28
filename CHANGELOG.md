@@ -2,6 +2,17 @@
 
 All notable changes to Creative AI are documented in this file.
 
+## [Unreleased]
+
+### Changed
+- New visual identity across every page: blue `#1D3ED7`, navy `#060C26` and paper `#F2EFE8`, with Racing Sans One, DG Rafah, Unbounded, Alexandria and JetBrains Mono.
+- One stylesheet, `styles/brand.css`, now owns colour and type. The older page stylesheets (`catalog.css`, `discovery-hub.css`, `product-pages.css`) carry layout only, and the dark-theme styles that were still inside some pages are gone.
+- Every catalog category has an Arabic name, page titles follow the chosen language, and search fields have labels for screen readers.
+- The tools page groups its availability filters behind "Show all" and folds the filter panel on small screens; the new-tools and quality pages show 48 tools at a time with "Show more".
+
+### Added
+- About page, a 404 page, a site-wide search palette (Ctrl+K), a comparison table on the compare page, toast messages for copy and stack actions, a favicon, and Open Graph tags on each page.
+
 ## [0.1.0] - 2026-09-13
 
 ### Added

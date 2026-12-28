@@ -137,3 +137,48 @@ class FinishingPassTests(unittest.TestCase):
         self.assertIn('class="compare-matrix"', html)
         self.assertIn('scope="row"', html)
         self.assertIn("No winner and no score.", html)
+
+
+class CleanupPassTests(unittest.TestCase):
+    """The site-wide cleanup: one stylesheet owns colour, no old theme left anywhere."""
+
+    OLD_THEME = ("#8b5cf6", "#a78bfa", "#ec4899", "#a3e635", "#67e8bd", "#7cefc7", "#0e151b", "#07100d")
+
+    def test_no_old_theme_colours_in_any_page_or_stylesheet(self):
+        files = list(ROOT.glob("*.html")) + list((ROOT / "styles").glob("*.css"))
+        for path in files:
+            text = path.read_text(encoding="utf-8").lower()
+            for colour in self.OLD_THEME:
+                self.assertNotIn(colour, text, f"{path.name} still has {colour}")
+
+    def test_page_stylesheets_carry_layout_only(self):
+        for name in ("catalog.css", "discovery-hub.css", "product-pages.css"):
+            css = (ROOT / "styles" / name).read_text(encoding="utf-8")
+            self.assertNotIn("!important", css, name)
+            self.assertNotRegex(css, r"#[0-9a-fA-F]{3,6}\b", name)
+
+    def test_every_category_has_an_arabic_name(self):
+        import json, re
+        icons = (ROOT / "scripts" / "tool-icons.js").read_text(encoding="utf-8")
+        names = json.loads(re.search(r"window\.CreativeAICategoryAr = (\{.*?\});", icons).group(1))
+        categories = {row[1] for row in json.loads((ROOT / "data" / "tools.json").read_text(encoding="utf-8"))}
+        self.assertEqual(sorted(categories - set(names)), [])
+
+    def test_pages_have_favicon_and_bilingual_titles(self):
+        dynamic = {"tool.html", "category.html", "compare.html", "recommend.html", "alternatives.html", "stack.html", "tools.html"}
+        for path in ROOT.glob("*.html"):
+            html = path.read_text(encoding="utf-8")
+            self.assertIn('rel="icon" href="favicon.svg"', html, path.name)
+            if path.name not in dynamic:
+                self.assertIn("data-title-ar=", html, path.name)
+            if path.name != "404.html":
+                self.assertIn('property="og:title"', html, path.name)
+        self.assertTrue((ROOT / "favicon.svg").exists())
+
+    def test_long_lists_are_paged_and_filters_fold_on_mobile(self):
+        tools = (ROOT / "tools.html").read_text(encoding="utf-8")
+        self.assertIn('id="filtersToggle"', tools)
+        self.assertIn("showAllAvailability", tools)
+        for name in ("new.html", "quality.html"):
+            self.assertIn('id="pager"', (ROOT / name).read_text(encoding="utf-8"), name)
+            self.assertIn("shown+=48", (ROOT / name).read_text(encoding="utf-8"), name)

@@ -3,15 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#060C26">
   <title>AI Tool Categories — Creative AI</title>
   <meta name="description" content="Browse the Creative AI maintained catalog by category.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Creative AI">
+  <meta property="og:title" content="AI Tool Categories — Creative AI">
+  <meta property="og:description" content="Browse the Creative AI maintained catalog by category.">
+  <meta name="twitter:card" content="summary">
   <link rel="stylesheet" href="styles/discovery-hub.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" href="fonts/dg-rafah.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles/brand.css">
 </head>
-<body class="discovery-redesign brand-pages">
+<body class="discovery-redesign brand-pages" data-title-en="AI Tool Categories — Creative AI" data-title-ar="تصنيفات أدوات الذكاء الاصطناعي — Creative AI">
 <main class="wrap discovery-page">
   <header class="top">
     <a class="brand" href="./" data-keep-lang>Creative <b>AI</b></a>
@@ -34,12 +41,13 @@
   </section>
   <footer class="footer bleed"><div class="footer-grid"><div><strong>Creative AI</strong> — <span data-en="Open source. Built for useful decisions." data-ar="مفتوح المصدر. مبني لقرارات مفيدة.">Open source. Built for useful decisions.</span></div><div class="footer-links"><a href="./" data-keep-lang data-en="Home" data-ar="الرئيسية">Home</a><a href="tools.html" data-keep-lang data-en="Tools" data-ar="الأدوات">Tools</a><a href="categories.html" data-keep-lang data-en="Categories" data-ar="التصنيفات">Categories</a><a href="new.html" data-keep-lang data-en="New" data-ar="جديد">New</a><a href="updates.html" data-keep-lang data-en="Updates" data-ar="التحديثات">Updates</a><a href="alternatives.html" data-keep-lang data-en="Alternatives" data-ar="البدائل">Alternatives</a><a href="quality.html" data-keep-lang data-en="Quality" data-ar="الجودة">Quality</a><a href="submit.html" data-keep-lang data-en="Suggest a tool" data-ar="اقترح أداة">Suggest a tool</a><a href="about.html" data-keep-lang data-en="About" data-ar="عن المشروع">About</a><a href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub</a></div></div><div class="giant" aria-hidden="true">Creative AI</div></footer>
 </main>
+<script src="scripts/tool-icons.js"></script>
 <script>
 const copy={
  en:{eyebrow:"BROWSE BY CATEGORY",title:"Start with the kind of work you want to do.",intro:"Every category is generated from the maintained Creative AI catalog, so counts stay tied to project data instead of marketing claims.",section:"Categories",sectionIntro:"Choose one to open a richer category page with tools, availability and maintained capability views.",search:"Search categories…",searchLabel:"Search categories",categoryCount:n=>`${n} categories`,tools:"Tools",categories:"Categories",newLabel:"New",updates:"Updates",submit:"Submit",all:"All tools",finder:"Guided finder",newly:"Newly tracked",latest:"Latest updates",count:n=>`${n} tool${n===1?"":"s"}`},
  ar:{eyebrow:"تصفّح حسب التصنيف",title:"ابدأ بنوع العمل الذي تريد إنجازه.",intro:"كل تصنيف يُبنى من دليل Creative AI المصان، لذلك الأعداد مرتبطة ببيانات المشروع لا بادعاءات تسويقية.",section:"التصنيفات",sectionIntro:"اختر تصنيفًا لفتح صفحة أغنى فيها الأدوات والتوفر وعروض الخصائص المصانة.",search:"ابحث عن تصنيف…",searchLabel:"ابحث عن تصنيف",categoryCount:n=>`${n} تصنيف`,tools:"الأدوات",categories:"التصنيفات",newLabel:"جديد",updates:"التحديثات",submit:"اقترح أداة",all:"كل الأدوات",finder:"مساعد الاختيار",newly:"المتتبع حديثًا",latest:"آخر التحديثات",count:n=>`${n} أداة`}
 };
-const categoryAr={"Writing & research":"الكتابة والبحث","Writing & coding":"الكتابة والبرمجة","Research & Google":"بحث وخدمات Google","Research":"بحث","Learn from your files":"التعلم من الملفات","Images":"صور","Images & design":"صور وتصميم","Design":"تصميم","Video":"فيديو","Voice & audio":"صوت","Music":"موسيقى","Coding":"برمجة","Web UI":"واجهات ويب","Web apps":"تطبيقات ويب","Build & deploy":"بناء ونشر","Automation":"أتمتة","Local models":"نماذج محلية","Local AI UI":"واجهة AI محلية","Image workflows":"تدفقات صور","Models & datasets":"نماذج وبيانات","AI development":"تطوير AI","Visual AI builder":"بناء AI مرئي","Product design":"تصميم منتجات","Presentations":"عروض","Knowledge work":"إدارة معرفة","Writing":"كتابة"};
+const categoryAr=window.CreativeAICategoryAr;
 let lang=new URLSearchParams(location.search).get("lang")==="ar"?"ar":"en",catalog=[],categoryQuery="";const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]));
 function validTool(row){return Array.isArray(row)&&row.length===6&&row.every(v=>typeof v==="string"&&v.trim())&&/^https?:\/\//.test(row[5])}
 function label(cat){return lang==="ar"?(categoryAr[cat]||cat):cat}

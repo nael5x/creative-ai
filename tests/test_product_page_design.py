@@ -19,7 +19,9 @@ class ProductPageDesignTests(unittest.TestCase):
         for page in PAGES:
             self.assertIn('styles/brand.css', (ROOT / page).read_text(encoding="utf-8"), page)
         self.assertIn('--accent', (ROOT / "styles" / "brand.css").read_text(encoding="utf-8"))
-        self.assertIn('linear-gradient(rgba(120,148,156,.045)', css)
+        # Cleanup pass: page stylesheets carry layout only; colour lives in styles/brand.css.
+        self.assertNotRegex(css, r'#[0-9a-fA-F]{3,6}\b')
+        self.assertNotIn('!important', css)
         self.assertNotIn('#8b5cf6', css.lower())
         self.assertNotIn('#ec4899', css.lower())
 
