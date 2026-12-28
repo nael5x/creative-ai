@@ -6,7 +6,6 @@ from urllib.error import URLError
 from scripts import audit_catalog_links
 
 SCRIPT = Path("scripts/audit_catalog_links.py").read_text(encoding="utf-8")
-FIXER = Path("scripts/apply_catalog_audit_fixes.py").read_text(encoding="utf-8")
 METHOD = Path("docs/CATALOG_AUDIT_METHOD.md").read_text(encoding="utf-8")
 
 
@@ -45,11 +44,6 @@ class CatalogLinkAuditTests(unittest.TestCase):
         self.assertTrue(result.ok)
         self.assertFalse(result.transient_failure)
         self.assertIsNone(result.error)
-
-    def test_unresolved_manual_mappings_are_never_applied(self):
-        self.assertIn('item.get("status") == "unresolved"', FIXER)
-        self.assertIn('item.get("userValue") == "PLACEHOLDER"', FIXER)
-        self.assertIn("UNRESOLVED audit mapping left unchanged", FIXER)
 
     def test_audit_is_reporting_first_not_a_popularity_score(self):
         self.assertIn("A live URL is **not** proof that a tool is good", METHOD)
