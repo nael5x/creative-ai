@@ -11,7 +11,9 @@ class DeveloperStudioDesignTests(unittest.TestCase):
         cls.css = (ROOT / "styles" / "design-system.css").read_text(encoding="utf-8")
 
     def test_homepage_loads_shared_design_system(self):
-        self.assertIn('href="styles/design-system.css"', self.html)
+        # Redesign phase 1: the homepage loads the brand layer instead of the old theme files.
+        self.assertIn('href="styles/brand.css"', self.html)
+        self.assertNotIn('href="styles/design-system.css"', self.html)
 
     def test_grid_background_is_subtle_and_developer_styled(self):
         self.assertIn("background-image:linear-gradient", self.css)

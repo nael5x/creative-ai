@@ -5,14 +5,15 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Creative AI — Find, compare and track useful AI tools</title>
   <meta name="description" content="A maintained bilingual AI tools discovery hub with search, categories, comparison, alternatives, stacks and official-source updates.">
-  <link rel="stylesheet" href="styles/design-system.css">
-  <link rel="stylesheet" href="styles/home-hub.css">
-  <link rel="stylesheet" href="styles/creative-ai-theme.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="fonts/dg-rafah.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles/brand.css">
 </head>
 <body class="home-page">
 <main class="wrap">
   <header class="top">
-    <a class="brand" href="./"><span class="brand-mark">&lt;/&gt;</span><span>Creative AI</span></a>
+    <a class="brand" href="./">Creative <b>AI</b></a>
     <nav class="nav" aria-label="Primary">
       <a id="navTools" href="tools.html">Tools</a>
       <a id="navCategories" href="categories.html">Categories</a>
@@ -21,16 +22,18 @@
       <a id="navCompare" href="compare.html?lang=en">Compare</a>
     </nav>
     <div class="actions">
+      <button class="search-open" type="button" data-open-search aria-label="Search the catalog"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><kbd>Ctrl K</kbd></button>
       <a class="btn github" href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       <button class="lang" id="lang" type="button" aria-label="Switch language">العربية</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="hero-ambient" aria-hidden="true"><canvas id="heroAmbient"></canvas></div>
+  <section class="hero bleed">
+    <div class="hero-rays" data-rays aria-hidden="true"></div>
     <div class="hero-copy">
       <div class="eyebrow" id="eyebrow">DISCOVER. COMPARE. BUILD.</div>
-      <h1 id="title">Find the right tool for your <span class="accent-word">workflow.</span></h1>
+      <h1 id="title" data-blur-words>Find the right tool for your <span class="accent-word">workflow.</span></h1>
       <p id="intro">Search a maintained catalog, browse categories, compare practical differences, track official updates and build a stack that fits how you work.</p>
       <div class="command">
         <span class="command-icon" aria-hidden="true">⌕</span>
@@ -71,12 +74,12 @@
     </div>
   </section>
 
-  <section class="logo-loop-section" aria-label="Featured AI tools">
+  <section class="logo-loop-section bleed" aria-label="Featured AI tools">
     <p class="logo-loop-label" id="logoLoopLabel">TOOLS IN THE CATALOG</p>
     <div class="logo-loop-viewport"><div class="logo-loop-track" id="logoLoopTrack"></div></div>
   </section>
 
-  <section class="home-discovery" aria-labelledby="discoverTitle">
+  <section class="home-discovery reveal" aria-labelledby="discoverTitle">
     <div class="section-intro"><div><h2 id="discoverTitle">Explore the catalog</h2><p id="discoverIntro">Different ways into the same maintained source of truth.</p></div></div>
     <div class="hub-links">
       <a class="hub-link" id="hubTools" href="tools.html"><span class="arrow">→</span><span class="kicker" id="hubToolsKicker">DATABASE</span><h3 id="hubToolsTitle">Browse all tools</h3><p id="hubToolsText">Search, filter and sort the full maintained catalog.</p></a>
@@ -86,12 +89,12 @@
     </div>
   </section>
 
-  <section class="category-home" aria-labelledby="categoryTitle">
+  <section class="category-home reveal" aria-labelledby="categoryTitle">
     <div class="section-head"><div><h2 id="categoryTitle">Browse by category</h2><p id="categoryIntro">Real category counts generated from the maintained catalog.</p></div><a class="section-more" id="allCategories" href="categories.html">All categories →</a></div>
     <div class="category-home-grid" id="categoryHighlights"><div class="empty">Loading categories…</div></div>
   </section>
 
-  <section class="product-paths" aria-labelledby="choicesTitle">
+  <section class="product-paths bleed" aria-labelledby="choicesTitle">
     <div class="section-intro"><div><h2 id="choicesTitle">Choose your path</h2><p id="choicesIntro">Four focused decision tools, one clear job each.</p></div></div>
     <div class="choice-grid">
       <a class="choice" id="choiceFind" href="recommend.html?lang=en"><span class="choice-arrow">→</span><span class="choice-icon">⌕</span><h3 id="findTitle">Find a tool</h3><p id="findText">Tell us the task and get a focused shortlist.</p></a>
@@ -101,24 +104,24 @@
     </div>
   </section>
 
-  <section class="section" id="directory">
+  <section class="section reveal" id="directory">
     <div class="section-head"><div><h2 id="directoryTitle">Explore useful tools</h2><p id="directoryIntro">Search a quick homepage view or open the full database for filters and sorting.</p></div><a class="section-more" id="allTools" href="tools.html">Full database →</a></div>
     <label class="search"><input id="search" type="search" placeholder="Search a tool or task…" autocomplete="off"></label>
     <div class="grid" id="tools"></div>
     <button class="lang show-more" id="showMore" type="button" hidden>Show all tools</button>
   </section>
 
-  <section class="timeline-strip" aria-labelledby="timelineTitle">
+  <section class="timeline-strip reveal" aria-labelledby="timelineTitle">
     <div class="section-head"><div><h2 id="timelineTitle">Catalog timeline</h2><p id="timelineIntro">First verified appearances in the maintained catalog — not product launch dates.</p></div><a class="section-more" id="allNew" href="new.html">Open lifecycle →</a></div>
     <div class="timeline-grid" id="timeline"><div class="empty">Loading lifecycle…</div></div>
   </section>
 
-  <section class="section" id="updatesSection">
+  <section class="section reveal" id="updatesSection">
     <div class="section-head"><div><h2 id="updatesTitle">Latest official-source updates</h2><p id="updatesIntro">Recent release changes from sources monitored by Creative AI.</p></div><div><small class="updated-at" id="updatedAt"></small> <a class="section-more" id="allUpdates" href="updates.html">All updates →</a></div></div>
     <div class="grid updates" id="updates"><div class="empty">Loading updates…</div></div>
   </section>
 
-  <footer class="footer"><div id="footer"><strong>Creative AI</strong> — Open source. Built for useful decisions.</div><div class="footer-links"><a href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub</a><a id="footerTools" href="tools.html">Tools</a><a id="footerCategories" href="categories.html">Categories</a><a id="footerFind" href="recommend.html?lang=en">Finder</a><a id="footerCompare" href="compare.html?lang=en">Compare</a></div></footer>
+  <footer class="footer bleed"><div class="footer-grid"><div id="footer"><strong>Creative AI</strong> — Open source. Built for useful decisions.</div><div class="footer-links"><a href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub</a><a id="footerTools" href="tools.html">Tools</a><a id="footerCategories" href="categories.html">Categories</a><a id="footerFind" href="recommend.html?lang=en">Finder</a><a id="footerCompare" href="compare.html?lang=en">Compare</a></div></div><div class="giant" aria-hidden="true">Creative AI</div></footer>
 </main>
 <script src="scripts/tool-icons.js"></script>
 <script>
@@ -143,5 +146,5 @@ $("lang").onclick=()=>{language=language==="en"?"ar":"en";applyLanguage()};$("se
 Promise.allSettled([fetch("data/tools.json",{cache:"default"}).then(r=>r.ok?r.json():Promise.reject()),fetch("data/updates.json",{cache:"default"}).then(r=>r.ok?r.json():Promise.reject()),fetch("data/tool-lifecycle.json",{cache:"default"}).then(r=>r.ok?r.json():Promise.reject())]).then(([toolsResult,feedResult,lifecycleResult])=>{if(toolsResult.status==="fulfilled")catalog=toolsResult.value.filter(validTool);if(feedResult.status==="fulfilled")feed=feedResult.value;if(lifecycleResult.status==="fulfilled")lifecycle=lifecycleResult.value;applyLanguage()});
 applyLanguage();
 </script>
-<script src="scripts/creative-ai-effects.js" defer></script>
+<script src="scripts/brand.js" defer></script>
 </body></html>
