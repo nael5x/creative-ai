@@ -47,13 +47,15 @@ class ToolIconAndResponsiveNavigationTests(unittest.TestCase):
         self.assertIn('CreativeAIIcons.markup(row[0],row[5])', detail)
 
     def test_mobile_navigation_remains_visible_and_scrollable(self):
-        for name in ("styles/design-system.css", "styles/product-pages.css"):
-            css = (ROOT / name).read_text(encoding="utf-8")
-            self.assertIn("display:flex!important", css, name)
-            self.assertIn("overflow-x:auto", css, name)
+        # Redesign: on narrow screens the shared header opens the nav from the menu button.
+        css = (ROOT / "styles" / "brand.css").read_text(encoding="utf-8")
+        self.assertIn(".top.open .nav{display:flex!important", css)
+        self.assertIn(".menu-toggle", css)
+        for page in ("index.html", "tools.html", "tool.html", "compare.html"):
+            self.assertIn('class="menu-toggle"', (ROOT / page).read_text(encoding="utf-8"), page)
 
     def test_shared_logo_styles_prevent_blank_or_unstable_icon_slots(self):
-        css = (ROOT / "styles" / "design-system.css").read_text(encoding="utf-8")
+        css = (ROOT / "styles" / "brand.css").read_text(encoding="utf-8")
         self.assertIn(".tool-logo", css)
         self.assertIn(".tool-logo-large", css)
         self.assertIn("width:44px", css)

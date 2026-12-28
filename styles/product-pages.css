@@ -1,4 +1,4 @@
-/* Base layer: styles/brand.css (design-system.css retired for these pages). */
+/* Base layer: styles/brand.css, loaded by each page. */
 
 /* Shared Developer Studio skin for Finder, Compare, Alternatives and My Stack. */
 :root{--page-panel:rgba(14,21,27,.9);--page-panel-2:rgba(17,26,32,.92);--page-border:#263640;--page-border-hover:#35515b}

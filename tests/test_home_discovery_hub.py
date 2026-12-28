@@ -3,7 +3,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 HOME = (ROOT / "index.html").read_text(encoding="utf-8")
-CSS = (ROOT / "styles" / "home-hub.css").read_text(encoding="utf-8")
+CSS = (ROOT / "styles" / "brand.css").read_text(encoding="utf-8")  # home-hub.css retired in the redesign
 
 
 class HomeDiscoveryHubTests(unittest.TestCase):
@@ -27,7 +27,7 @@ class HomeDiscoveryHubTests(unittest.TestCase):
 
     def test_hub_stays_responsive_and_uses_existing_tokens(self):
         self.assertIn("var(--line)", CSS)
-        self.assertIn("var(--accent)", CSS)
+        self.assertIn("--accent:var(--blue)", CSS)
         self.assertIn("@media(max-width:620px)", CSS)
 
 

@@ -223,6 +223,29 @@
   document.querySelectorAll("[data-open-search]").forEach(b => b.addEventListener("click", () => open()));
   window.CreativeAISearch = {open, close};
 
+  /* ---------- Sonner-style toasts for real actions (copy link, stack changes) ---------- */
+  let toaster = null;
+  window.CreativeAIToast = (message, opts = {}) => {
+    if (!message) return;
+    if (!toaster) {
+      toaster = document.createElement("section");
+      toaster.className = "toaster";
+      toaster.setAttribute("role", "status");
+      toaster.setAttribute("aria-live", "polite");
+      document.body.appendChild(toaster);
+    }
+    const item = document.createElement("div");
+    item.className = "toast" + (opts.tone ? " " + opts.tone : "");
+    item.innerHTML = '<span class="toast-dot" aria-hidden="true"></span><span class="toast-text"></span>';
+    item.querySelector(".toast-text").textContent = message;
+    toaster.appendChild(item);
+    while (toaster.children.length > 3) toaster.firstElementChild.remove();
+    requestAnimationFrame(() => item.classList.add("in"));
+    const remove = () => { item.classList.remove("in"); setTimeout(() => item.remove(), reduce ? 0 : 220); };
+    setTimeout(remove, opts.duration || 3200);
+    item.addEventListener("click", remove);
+  };
+
   /* ---------- Shared chrome copy follows the page language ---------- */
   const CHROME = {en: {search: "Search the catalog", menu: "Menu"}, ar: {search: "ابحث في الدليل", menu: "القائمة"}};
   const syncChrome = () => {

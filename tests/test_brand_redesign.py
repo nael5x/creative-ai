@@ -109,3 +109,31 @@ class PhaseTwoPagesTests(unittest.TestCase):
         self.assertIn('/creative-ai/', html)
         self.assertIn('class="glitch"', html)
         self.assertIn('name="robots" content="noindex"', html)
+
+
+class FinishingPassTests(unittest.TestCase):
+    def read(self, name):
+        return (ROOT / name).read_text(encoding="utf-8")
+
+    def test_old_theme_files_are_removed(self):
+        for name in ("styles/design-system.css", "styles/creative-ai-theme.css", "styles/home-hub.css", "scripts/creative-ai-effects.js"):
+            self.assertFalse((ROOT / name).exists(), name)
+
+    def test_home_and_tools_share_the_six_link_nav(self):
+        for name in ("index.html", "tools.html"):
+            nav = re.search(r'<nav class="nav".*?</nav>', self.read(name), re.S).group(0)
+            visible = re.findall(r'<a(?![^>]*\bhidden\b)[^>]*href="([a-z]+)\.html', nav)
+            self.assertEqual(visible, ["tools", "categories", "recommend", "compare", "stack", "updates"], name)
+
+    def test_toasts_follow_real_actions(self):
+        self.assertIn("window.CreativeAIToast", JS)
+        self.assertIn('setAttribute("aria-live", "polite")', JS)
+        for name in ("compare.html", "recommend.html", "alternatives.html", "stack.html", "tool.html"):
+            self.assertIn("CreativeAIToast(", self.read(name), name)
+
+    def test_compare_table_has_no_winner(self):
+        html = self.read("compare.html")
+        self.assertIn("function matrix(", html)
+        self.assertIn('class="compare-matrix"', html)
+        self.assertIn('scope="row"', html)
+        self.assertIn("No winner and no score.", html)
