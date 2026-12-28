@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="fonts/dg-rafah.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles/brand.css">
+  <title>About — Creative AI</title>
+  <meta name="description" content="What Creative AI is, where its data comes from, how it stays accurate and how to contribute.">
+</head>
+<body class="about-page brand-pages" data-title-en="About — Creative AI" data-title-ar="عن المشروع — Creative AI">
+<main class="wrap">
+  <header class="top">
+    <a class="brand" href="./" data-keep-lang>Creative <b>AI</b></a>
+    <nav class="nav" aria-label="Primary"><a href="tools.html" data-keep-lang data-en="Tools" data-ar="الأدوات">Tools</a><a href="categories.html" data-keep-lang data-en="Categories" data-ar="التصنيفات">Categories</a><a href="recommend.html" data-keep-lang data-en="Finder" data-ar="مساعد الاختيار">Finder</a><a href="compare.html" data-keep-lang data-en="Compare" data-ar="قارن">Compare</a><a href="stack.html" data-keep-lang data-en="My Stack" data-ar="مجموعتي">My Stack</a><a href="updates.html" data-keep-lang data-en="Updates" data-ar="التحديثات">Updates</a></nav>
+    <div class="actions"><button class="search-open" type="button" data-open-search aria-label="Search the catalog"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><kbd>Ctrl K</kbd></button><a class="btn github" href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a><button class="lang" id="lang" type="button">العربية</button><button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+  </header>
+
+  <section class="page-hero bleed about-hero">
+    <div class="about-dither" data-dither aria-hidden="true"></div>
+    <div class="about-copy">
+      <div class="eyebrow" data-en="ABOUT THE PROJECT" data-ar="عن المشروع">ABOUT THE PROJECT</div>
+      <h1 data-en="An open catalog of AI tools, kept honest." data-ar="دليل مفتوح لأدوات الذكاء الاصطناعي، بمعلومات صادقة.">An open catalog of AI tools, kept honest.</h1>
+      <p data-en="Creative AI is a bilingual directory and update monitor for practical AI tools. It explains what each tool is for and links back to official sources instead of republishing them." data-ar="Creative AI دليل ثنائي اللغة ومراقب تحديثات لأدوات الذكاء الاصطناعي العملية. يشرح فائدة كل أداة ويحيلك إلى مصادرها الرسمية بدل إعادة نشر محتواها.">Creative AI is a bilingual directory and update monitor for practical AI tools. It explains what each tool is for and links back to official sources instead of republishing them.</p>
+    </div>
+  </section>
+
+  <section class="about-stats" aria-label="Live numbers">
+    <div class="metric-card"><strong id="statTools">—</strong><small data-en="tools in the catalog" data-ar="أداة في الدليل">tools in the catalog</small></div>
+    <div class="metric-card"><strong id="statSources">—</strong><small data-en="monitored release sources" data-ar="مصدر إصدارات مراقب">monitored release sources</small></div>
+    <div class="metric-card"><strong id="statQuality">—</strong><small data-en="tools with a quality record" data-ar="أداة لها سجل جودة">tools with a quality record</small></div>
+  </section>
+  <p class="about-note" data-en="Read live from the site's own data files each time the page opens." data-ar="تُقرأ مباشرة من ملفات بيانات الموقع في كل مرة تُفتح الصفحة.">Read live from the site's own data files each time the page opens.</p>
+
+  <section class="about-grid">
+    <article class="card">
+      <h2 data-en="What it does" data-ar="ماذا يفعل">What it does</h2>
+      <ul>
+        <li><span data-en="Explains practical AI tools in English and Arabic." data-ar="يشرح أدوات الذكاء الاصطناعي العملية بالعربية والإنجليزية.">Explains practical AI tools in English and Arabic.</span></li>
+        <li><span data-en="Groups tools by purpose, so you can search by task and not only by brand." data-ar="يجمع الأدوات حسب الغرض، فتبحث حسب المهمة وليس فقط حسب الاسم.">Groups tools by purpose, so you can search by task and not only by brand.</span></li>
+        <li><span data-en="Monitors selected release feeds and refreshes the updates every six hours through GitHub Actions." data-ar="يراقب مصادر إصدارات مختارة ويحدّث التحديثات كل ست ساعات عبر GitHub Actions.">Monitors selected release feeds and refreshes the updates every six hours through GitHub Actions.</span></li>
+        <li><span data-en="Records a health result for every monitored source on each run." data-ar="يسجّل حالة كل مصدر مراقب في كل تشغيل.">Records a health result for every monitored source on each run.</span></li>
+      </ul>
+    </article>
+    <article class="card">
+      <h2 data-en="How it stays accurate" data-ar="كيف يبقى دقيقًا">How it stays accurate</h2>
+      <ul>
+        <li><span data-en="Tool links point to official destinations." data-ar="روابط الأدوات تشير إلى وجهاتها الرسمية.">Tool links point to official destinations.</span></li>
+        <li><span data-en="New tools need an official source and concrete user value; a submission never means automatic inclusion." data-ar="الأداة الجديدة تحتاج مصدرًا رسميًا وفائدة واضحة، والاقتراح لا يعني الإضافة التلقائية.">New tools need an official source and concrete user value; a submission never means automatic inclusion.</span></li>
+        <li><span data-en="Catalog dates are the first verified appearance in the catalog, not product launch dates." data-ar="تواريخ الدليل هي أول ظهور موثّق فيه، وليست تواريخ إطلاق المنتجات.">Catalog dates are the first verified appearance in the catalog, not product launch dates.</span></li>
+        <li><span data-en="Changes are small and reviewable, and the full test suite runs on every pull request." data-ar="التغييرات صغيرة وقابلة للمراجعة، وتعمل الاختبارات كاملة على كل طلب دمج.">Changes are small and reviewable, and the full test suite runs on every pull request.</span></li>
+      </ul>
+      <a class="about-link" href="quality.html" data-keep-lang data-en="See the quality page →" data-ar="شاهد صفحة الجودة ←">See the quality page →</a>
+    </article>
+    <article class="card">
+      <h2 data-en="Contribute" data-ar="ساهم">Contribute</h2>
+      <p data-en="Corrections, new tools, release sources, Arabic or English copy, tests and accessibility fixes are all welcome." data-ar="التصحيحات والأدوات الجديدة ومصادر الإصدارات وتحسين النصوص العربية أو الإنجليزية والاختبارات وتحسينات الوصول كلها مرحّب بها.">Corrections, new tools, release sources, Arabic or English copy, tests and accessibility fixes are all welcome.</p>
+      <div class="about-actions">
+        <a class="btn primary" href="submit.html" data-keep-lang data-en="Suggest a tool" data-ar="اقترح أداة">Suggest a tool</a>
+        <a class="btn" href="https://github.com/nael5x/creative-ai/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" data-en="Contributing guide ↗" data-ar="دليل المساهمة ↗">Contributing guide ↗</a>
+      </div>
+    </article>
+    <article class="card">
+      <h2 data-en="Open source" data-ar="مفتوح المصدر">Open source</h2>
+      <p data-en="Creative AI is available under the MIT License. The site is static HTML with no build step, served from the public repository." data-ar="Creative AI متاح بترخيص MIT. الموقع صفحات HTML ثابتة بدون خطوة بناء، ويُنشر من المستودع العام.">Creative AI is available under the MIT License. The site is static HTML with no build step, served from the public repository.</p>
+      <div class="about-actions">
+        <a class="btn" href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer" data-en="View on GitHub ↗" data-ar="شاهده على GitHub ↗">View on GitHub ↗</a>
+        <a class="btn" href="https://github.com/nael5x" target="_blank" rel="noopener noreferrer" data-en="Maintainer: @nael5x ↗" data-ar="المشرف: ‎@nael5x ↗">Maintainer: @nael5x ↗</a>
+      </div>
+    </article>
+  </section>
+
+  <footer class="footer bleed"><div class="footer-grid"><div><strong>Creative AI</strong> — <span data-en="Open source. Built for useful decisions." data-ar="مفتوح المصدر. مبني لقرارات مفيدة.">Open source. Built for useful decisions.</span></div><div class="footer-links"><a href="./" data-keep-lang data-en="Home" data-ar="الرئيسية">Home</a><a href="tools.html" data-keep-lang data-en="Tools" data-ar="الأدوات">Tools</a><a href="categories.html" data-keep-lang data-en="Categories" data-ar="التصنيفات">Categories</a><a href="new.html" data-keep-lang data-en="New" data-ar="جديد">New</a><a href="updates.html" data-keep-lang data-en="Updates" data-ar="التحديثات">Updates</a><a href="alternatives.html" data-keep-lang data-en="Alternatives" data-ar="البدائل">Alternatives</a><a href="quality.html" data-keep-lang data-en="Quality" data-ar="الجودة">Quality</a><a href="submit.html" data-keep-lang data-en="Suggest a tool" data-ar="اقترح أداة">Suggest a tool</a><a href="about.html" data-keep-lang data-en="About" data-ar="عن المشروع">About</a><a href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub</a></div></div><div class="giant" aria-hidden="true">Creative AI</div></footer>
+</main>
+<script>
+(()=>{const d=document.documentElement,btn=document.getElementById("lang");
+let l=new URLSearchParams(location.search).get("lang")==="ar"?"ar":"en";
+const apply=()=>{d.lang=l;d.dir=l==="ar"?"rtl":"ltr";document.body.classList.toggle("rtl",l==="ar");btn.textContent=l==="en"?"العربية":"English";document.title=document.body.dataset["title"+(l==="ar"?"Ar":"En")];};
+btn.addEventListener("click",()=>{l=l==="en"?"ar":"en";apply()});apply();})();
+</script>
+<script>
+(()=>{const fmt=n=>new Intl.NumberFormat(document.documentElement.lang==="ar"?"ar":"en").format(n);
+const set=(id,n)=>{const el=document.getElementById(id);if(el&&Number.isFinite(n)){el.dataset.n=n;el.textContent=fmt(n)}};
+const get=u=>fetch(u,{cache:"default"}).then(r=>r.ok?r.json():Promise.reject());
+get("data/tools.json").then(d=>set("statTools",Array.isArray(d)?d.length:NaN)).catch(()=>{});
+get("data/updates.json").then(d=>set("statSources",d&&d.sourceHealth?d.sourceHealth.total:NaN)).catch(()=>{});
+get("data/catalog-quality.json").then(d=>set("statQuality",d&&Array.isArray(d.tools)?d.tools.length:NaN)).catch(()=>{});
+new MutationObserver(()=>document.querySelectorAll("[data-n]").forEach(el=>el.textContent=fmt(+el.dataset.n))).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});})();
+</script>
+<script src="scripts/brand.js" defer></script>
+</body>
+</html>

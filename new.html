@@ -5,23 +5,25 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Newly tracked AI tools — Creative AI</title>
   <meta name="description" content="See tools by the first verified date they appeared in the maintained Creative AI catalog.">
-  <link rel="stylesheet" href="styles/design-system.css">
   <link rel="stylesheet" href="styles/catalog.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="fonts/dg-rafah.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles/brand.css">
   <style>
     .new-page{padding-bottom:72px}.new-hero{padding:62px 0 26px;max-width:900px}.new-hero h1{font-size:clamp(42px,6vw,72px);line-height:1;letter-spacing:-.055em;margin:12px 0 16px}.new-hero p{color:var(--muted);font-size:17px;max-width:760px;margin:0}.tracking-note{margin:22px 0 28px;border:1px solid var(--line);background:rgba(14,21,27,.9);border-radius:16px;padding:16px 18px;display:flex;justify-content:space-between;gap:18px;align-items:center}.tracking-note strong{display:block;margin-bottom:4px}.tracking-note p{margin:0;color:var(--muted);font-size:13px}.tracking-date{font:800 11px var(--mono);color:var(--accent);white-space:nowrap}.new-toolbar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:14px}.view-tabs{display:flex;gap:7px;flex-wrap:wrap}.view-tabs button{border:1px solid var(--line);background:#0e151b;color:#9facaf;border-radius:999px;padding:7px 11px;font-size:11px}.view-tabs button.active,.view-tabs button:hover{border-color:#33534f;color:#d8f5eb;background:#10221e}.new-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.new-card{position:relative;display:flex;flex-direction:column;min-height:220px;border:1px solid var(--line);border-radius:15px;background:rgba(14,21,27,.9);padding:16px}.new-card h2{font-size:19px;margin:14px 0 7px}.new-card p{color:var(--muted);font-size:13px;margin:0}.new-card .date{font:750 11px var(--mono);color:#8fa0a2;margin-top:auto;padding-top:18px}.new-card a{position:absolute;inset:0;text-indent:-9999px;overflow:hidden}.status-added{color:#b9e8cb;border-color:#254939;background:#0e2319}.status-baseline{color:#b7c1c3;border-color:#34424a;background:#121a20}.status-renamed{color:#b7cbd2;border-color:#35464f;background:#141c22}.empty-new{grid-column:1/-1;border:1px dashed #33434a;border-radius:14px;padding:32px;text-align:center;color:var(--muted)}
     @media(max-width:900px){.new-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.tracking-note,.new-toolbar{align-items:flex-start;flex-direction:column}.new-grid{grid-template-columns:1fr}}
   </style>
-  <link rel="stylesheet" href="styles/creative-ai-theme.css">
 </head>
-<body class="catalog-redesign">
+<body class="catalog-redesign brand-pages">
 <main class="wrap new-page">
   <header class="top">
-    <a class="brand" href="./"><span class="brand-mark">&lt;/&gt;</span><span>Creative AI</span></a>
-    <nav class="nav" aria-label="Primary"><a id="navTools" href="tools.html">Tools</a><a id="navCategories" href="categories.html">Categories</a><a id="navNew" href="new.html" aria-current="page">New</a><a id="navUpdates" href="updates.html">Updates</a><a id="navSubmit" href="submit.html">Submit</a></nav>
-    <div class="actions"><a class="btn github" href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a><button class="lang" id="lang" type="button">العربية</button></div>
+    <a class="brand" href="./" data-keep-lang>Creative <b>AI</b></a>
+    <nav class="nav" aria-label="Primary"><a id="navTools" href="tools.html">Tools</a><a id="navCategories" href="categories.html">Categories</a><a href="recommend.html" data-keep-lang data-en="Finder" data-ar="مساعد الاختيار">Finder</a><a href="compare.html" data-keep-lang data-en="Compare" data-ar="مقارنة">Compare</a><a href="stack.html" data-keep-lang data-en="My Stack" data-ar="مجموعتي">My Stack</a><a id="navUpdates" href="updates.html">Updates</a><a id="navNew" href="new.html" hidden>New</a><a id="navSubmit" href="submit.html" hidden>Submit</a></nav>
+    <div class="actions"><button class="search-open" type="button" data-open-search aria-label="Search the catalog"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><kbd>Ctrl K</kbd></button><a class="btn github" href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a><button class="lang" id="lang" type="button">العربية</button><button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
   </header>
 
-  <section class="new-hero">
+  <section class="new-hero page-hero bleed">
     <div class="eyebrow" id="eyebrow">CATALOG LIFECYCLE</div>
     <h1 id="title">Newly tracked tools, with dates we can prove.</h1>
     <p id="intro">Creative AI records the first verified date a tool appears in the maintained catalog. This is a catalog date — not the product's launch date.</p>
@@ -38,6 +40,7 @@
   </div>
 
   <section class="new-grid" id="grid"><div class="empty-new">Loading lifecycle data…</div></section>
+  <footer class="footer bleed"><div class="footer-grid"><div><strong>Creative AI</strong> — <span data-en="Open source. Built for useful decisions." data-ar="مفتوح المصدر. مبني لقرارات مفيدة.">Open source. Built for useful decisions.</span></div><div class="footer-links"><a href="./" data-keep-lang data-en="Home" data-ar="الرئيسية">Home</a><a href="tools.html" data-keep-lang data-en="Tools" data-ar="الأدوات">Tools</a><a href="categories.html" data-keep-lang data-en="Categories" data-ar="التصنيفات">Categories</a><a href="new.html" data-keep-lang data-en="New" data-ar="جديد">New</a><a href="updates.html" data-keep-lang data-en="Updates" data-ar="التحديثات">Updates</a><a href="alternatives.html" data-keep-lang data-en="Alternatives" data-ar="البدائل">Alternatives</a><a href="quality.html" data-keep-lang data-en="Quality" data-ar="الجودة">Quality</a><a href="submit.html" data-keep-lang data-en="Suggest a tool" data-ar="اقترح أداة">Suggest a tool</a><a href="about.html" data-keep-lang data-en="About" data-ar="عن المشروع">About</a><a href="https://github.com/nael5x/creative-ai" target="_blank" rel="noopener noreferrer">GitHub</a></div></div><div class="giant" aria-hidden="true">Creative AI</div></footer>
 </main>
 <script src="scripts/tool-icons.js"></script>
 <script>
@@ -52,5 +55,5 @@ function apply(){const t=copy[lang];document.documentElement.lang=lang;document.
 document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view;render()});$("lang").onclick=()=>{lang=lang==="en"?"ar":"en";apply()};
 Promise.all([fetch("data/tools.json",{cache:"default"}),fetch("data/tool-lifecycle.json",{cache:"default"})]).then(async([a,b])=>{if(!a.ok||!b.ok)throw new Error("load failed");catalog=await a.json();lifecycle=await b.json();apply()}).catch(()=>{$("grid").innerHTML=`<div class="empty-new">${esc(copy[lang].failed)}</div>`});
 </script>
-<script src="scripts/creative-ai-effects.js" defer></script>
+<script src="scripts/brand.js" defer></script>
 </body></html>

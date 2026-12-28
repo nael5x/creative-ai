@@ -55,6 +55,48 @@
   }
   document.querySelectorAll("[data-rays]").forEach(lightRays);
 
+  /* ---------- B5 shader dithering (About hero; one still frame under reduced motion) ---------- */
+  const DITHER = "precision mediump float;uniform vec2 r;uniform float t;" +
+    "float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}" +
+    "float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}" +
+    "float b2(vec2 a){a=floor(a);return fract(a.x/2.+a.y*a.y*.75);}float bayer(vec2 a){return b2(.5*a)*.25+b2(a);}" +
+    "void main(){vec2 px=gl_FragCoord.xy;vec2 uv=px/r;float as=r.x/r.y;vec2 p=vec2(uv.x*as,uv.y)*2.6;" +
+    "float v=n(p+vec2(t*.05,t*.03))*.6+n(p*2.1-vec2(t*.04,0.))*.3+n(p*4.3+t*.02)*.1;" +
+    "v=v*.85+(1.-uv.y)*.35-.12;float cell=3.;float d=step(bayer(px/cell),v);" +
+    "vec3 navy=vec3(.024,.047,.149),blue=vec3(.114,.243,.843);gl_FragColor=vec4(mix(navy,blue,d*.9),1.);}";
+  function dither(host) {
+    const c = document.createElement("canvas");
+    c.setAttribute("aria-hidden", "true");
+    host.prepend(c);
+    let gl = null;
+    try { gl = c.getContext("webgl", {antialias: false}); } catch (e) { gl = null; }
+    if (!gl) { c.remove(); return; }
+    const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
+    const prog = gl.createProgram();
+    gl.attachShader(prog, sh(gl.VERTEX_SHADER, "attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}"));
+    gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, DITHER));
+    gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { c.remove(); return; }
+    gl.useProgram(prog);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,1,-1,-1,1,1,1]), gl.STATIC_DRAW);
+    const loc = gl.getAttribLocation(prog, "a");
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+    const ur = gl.getUniformLocation(prog, "r"), ut = gl.getUniformLocation(prog, "t"), t0 = performance.now();
+    let raf = 0, visible = true;
+    const size = () => { c.width = Math.max(1, c.clientWidth | 0); c.height = Math.max(1, c.clientHeight | 0); gl.viewport(0, 0, c.width, c.height); };
+    const draw = tt => { gl.uniform2f(ur, c.width, c.height); gl.uniform1f(ut, tt); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); };
+    const loop = () => { raf = 0; if (!visible || document.hidden) return; draw((performance.now() - t0) / 1000); raf = requestAnimationFrame(loop); };
+    if ("ResizeObserver" in window) new ResizeObserver(() => { size(); if (reduce) draw(12); }).observe(c);
+    size();
+    if (reduce) { draw(12); return; }
+    if ("IntersectionObserver" in window) new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible && !raf) loop(); }).observe(c);
+    document.addEventListener("visibilitychange", () => { if (!document.hidden && visible && !raf) loop(); });
+    loop();
+  }
+  document.querySelectorAll("[data-dither]").forEach(dither);
+
   /* ---------- T1 blur-in headline (re-run after each language switch) ---------- */
   let lastHeadline = "";
   function splitWords(el) {

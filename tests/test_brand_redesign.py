@@ -65,3 +65,47 @@ class PhaseOnePagesTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+PHASE_TWO = ["tool.html", "categories.html", "category.html", "compare.html", "recommend.html",
+             "alternatives.html", "stack.html", "new.html", "updates.html", "quality.html", "submit.html"]
+
+
+class PhaseTwoPagesTests(unittest.TestCase):
+    def read(self, name):
+        return (ROOT / name).read_text(encoding="utf-8")
+
+    def test_pages_load_brand_layer_and_drop_old_themes(self):
+        for name in PHASE_TWO + ["about.html", "404.html"]:
+            html = self.read(name)
+            self.assertIn('href="styles/brand.css"', html, name)
+            self.assertIn('src="scripts/brand.js"', html, name)
+            for old in ("design-system.css", "creative-ai-theme.css", "creative-ai-effects.js"):
+                self.assertNotIn(old, html, name)
+
+    def test_shared_chrome(self):
+        for name in PHASE_TWO + ["about.html", "404.html"]:
+            html = self.read(name)
+            self.assertIn("data-open-search", html, name)
+            self.assertIn('class="menu-toggle"', html, name)
+            self.assertIn('id="lang"', html, name)
+            self.assertIn('class="footer bleed"', html, name)
+            self.assertIn('href="about.html"', html, name)
+
+    def test_page_heroes_are_full_bleed(self):
+        for name in PHASE_TWO:
+            self.assertRegex(self.read(name), r'<section class="[^"]*page-hero bleed', name)
+
+    def test_about_reads_live_data(self):
+        html = self.read("about.html")
+        self.assertIn("data-dither", html)
+        for source in ("data/tools.json", "data/updates.json", "data/catalog-quality.json"):
+            self.assertIn(source, html)
+        self.assertIn("[data-dither]", JS)
+
+    def test_not_found_page_works_at_nested_paths(self):
+        html = self.read("404.html")
+        self.assertLess(html.index('createElement("base")'), html.index('styles/brand.css'))
+        self.assertIn('/creative-ai/', html)
+        self.assertIn('class="glitch"', html)
+        self.assertIn('name="robots" content="noindex"', html)
