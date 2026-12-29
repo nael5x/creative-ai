@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:39:54.829585+00:00",
+  "updatedAt": "2026-12-29T07:21:13.444359+00:00",
   "items": [
     {
       "id": "tag:github.com,2008:Repository/658928958/v0.40.26",
@@ -102,6 +102,16 @@
       "why": "Useful for private local AI experimentation and open models."
     },
     {
+      "id": "tag:github.com,2008:Repository/552661142/langchain-core==1.9.8",
+      "title": "langchain-core==1.9.8",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+      "publishedAt": "2026-12-29T02:04:14Z",
+      "source": "LangChain",
+      "kind": "AI development",
+      "purpose": "Build assistants, agents and RAG applications.",
+      "why": "Useful for developers building AI products."
+    },
+    {
       "id": "tag:github.com,2008:Repository/552661142/langchain-core==1.9.7",
       "title": "langchain-core==1.9.7",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
@@ -186,16 +196,6 @@
       "title": "langchain-openai==1.8.11",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
       "publishedAt": "2026-12-17T23:52:10Z",
-      "source": "LangChain",
-      "kind": "AI development",
-      "purpose": "Build assistants, agents and RAG applications.",
-      "why": "Useful for developers building AI products."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/552661142/langchain-openai==1.8.10",
-      "title": "langchain-openai==1.8.10",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
-      "publishedAt": "2026-12-14T16:37:36Z",
       "source": "LangChain",
       "kind": "AI development",
       "purpose": "Build assistants, agents and RAG applications.",
@@ -502,6 +502,16 @@
       "why": "Useful for people who use Ollama or self-hosted models."
     },
     {
+      "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev18",
+      "title": "v1.15.0.dev18",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev18",
+      "publishedAt": "2026-12-29T04:12:25Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
       "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev17",
       "title": "v1.15.0.dev17",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev17",
@@ -586,16 +596,6 @@
       "title": "v1.15.0.dev9",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev9",
       "publishedAt": "2026-12-18T00:22:21Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev8",
-      "title": "v1.15.0.dev8",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev8",
-      "publishedAt": "2026-12-17T00:21:16Z",
       "source": "Langflow",
       "kind": "Visual AI builder",
       "purpose": "Create AI flows visually and connect components.",
@@ -802,90 +802,10 @@
       "why": "Useful for search and Q&A over documents or databases."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1259002",
-      "title": "AIWriteBook",
-      "url": "https://www.producthunt.com/products/aiwritebook",
-      "publishedAt": "2026-12-28T14:35:03-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
       "id": "tag:www.producthunt.com,2005:Post/1386770",
       "title": "ZigZag",
       "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
-      "publishedAt": "2026-12-28T14:16:01-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1367567",
-      "title": "World Model for Agentic Commerce",
-      "url": "https://www.producthunt.com/products/gordon-world-model",
-      "publishedAt": "2026-12-28T14:16:01-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1375497",
-      "title": "Lanes by Polylane",
-      "url": "https://www.producthunt.com/products/polylane",
-      "publishedAt": "2026-12-28T14:16:01-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1369654",
-      "title": "AI Engineering from Scratch",
-      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-      "publishedAt": "2026-12-28T14:36:47-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1386334",
-      "title": "Grind",
-      "url": "https://www.producthunt.com/products/grind-4",
-      "publishedAt": "2026-12-28T14:16:01-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1376384",
-      "title": "Conjuro",
-      "url": "https://www.producthunt.com/products/conjuro",
-      "publishedAt": "2026-12-28T14:34:37-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1386062",
-      "title": "Claude Cross-Project Messaging",
-      "url": "https://www.producthunt.com/products/claude",
-      "publishedAt": "2026-12-28T14:36:32-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1386818",
-      "title": "Willow Notetaker for iOS",
-      "url": "https://www.producthunt.com/products/willow-voice",
-      "publishedAt": "2026-12-28T13:51:13-08:00",
+      "publishedAt": "2026-12-28T23:19:50-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -895,7 +815,87 @@
       "id": "tag:www.producthunt.com,2005:Post/1369796",
       "title": "NotClass",
       "url": "https://www.producthunt.com/products/notclass",
-      "publishedAt": "2026-12-28T14:16:01-08:00",
+      "publishedAt": "2026-12-28T22:54:32-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1369654",
+      "title": "AI Engineering from Scratch",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "publishedAt": "2026-12-28T23:13:09-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1367567",
+      "title": "World Model for Agentic Commerce",
+      "url": "https://www.producthunt.com/products/gordon-world-model",
+      "publishedAt": "2026-12-28T23:16:19-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1259002",
+      "title": "AIWriteBook",
+      "url": "https://www.producthunt.com/products/aiwritebook",
+      "publishedAt": "2026-12-28T22:56:27-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1386062",
+      "title": "Claude Cross-Project Messaging",
+      "url": "https://www.producthunt.com/products/claude",
+      "publishedAt": "2026-12-28T23:17:03-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1385486",
+      "title": "visiongrep",
+      "url": "https://www.producthunt.com/products/visiongrep",
+      "publishedAt": "2026-12-28T23:10:02-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1386818",
+      "title": "Willow Notetaker for iOS",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "publishedAt": "2026-12-28T22:55:39-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1386334",
+      "title": "Grind",
+      "url": "https://www.producthunt.com/products/grind-4",
+      "publishedAt": "2026-12-28T22:56:03-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1375497",
+      "title": "Lanes by Polylane",
+      "url": "https://www.producthunt.com/products/polylane",
+      "publishedAt": "2026-12-28T22:24:23-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
