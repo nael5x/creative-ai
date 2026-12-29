@@ -1,8 +1,49 @@
+<div align="center">
+
 # Creative AI
 
-Creative AI is a bilingual AI update monitor and practical directory for tools, releases, open-source projects, and verified discovery signals.
+**Find, compare and track useful AI tools, in English and Arabic.**
 
-The public site combines a curated tool directory with an automated source monitor that refreshes `data/updates.json` every six hours through GitHub Actions.
+**اعثر على أدوات الذكاء الاصطناعي المفيدة، وقارن بينها، وتابع تحديثاتها، بالعربية والإنجليزية.**
+
+[**Open the live site**](https://nael5x.github.io/creative-ai/) ·
+[Browse tools](https://nael5x.github.io/creative-ai/tools.html) ·
+[Get a recommendation](https://nael5x.github.io/creative-ai/recommend.html) ·
+[Compare](https://nael5x.github.io/creative-ai/compare.html) ·
+[Suggest a tool](https://nael5x.github.io/creative-ai/submit.html)
+
+[![Validate tools](https://github.com/nael5x/creative-ai/actions/workflows/validate-tools.yml/badge.svg)](https://github.com/nael5x/creative-ai/actions/workflows/validate-tools.yml)
+[![Test project suite](https://github.com/nael5x/creative-ai/actions/workflows/test-feed-parsers.yml/badge.svg)](https://github.com/nael5x/creative-ai/actions/workflows/test-feed-parsers.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-1D3ED7.svg)](LICENSE)
+
+</div>
+
+Creative AI is a free, open-source AI tools directory that needs no account. It explains what each tool is for, links to its official site, and marks which entries were reviewed against first-party sources. A submission never means automatic inclusion. An automated monitor also refreshes official release updates every six hours.
+
+If the project helps you, a star on GitHub helps other people find it.
+
+## What you can do on the site
+
+| Page | What it does |
+| --- | --- |
+| [Home](https://nael5x.github.io/creative-ai/) | Search by task, browse categories and see what changed recently |
+| [Tools](https://nael5x.github.io/creative-ai/tools.html) | Filter the full catalog by category, availability, review status and capabilities |
+| [Recommend](https://nael5x.github.io/creative-ai/recommend.html) | Pick a task, budget and priority and get an explainable shortlist |
+| [Compare](https://nael5x.github.io/creative-ai/compare.html) | Put two or three tools side by side, with no invented benchmark scores |
+| [Alternatives](https://nael5x.github.io/creative-ai/alternatives.html) | Find free, open-source or privacy-friendly alternatives to a tool |
+| [My stack](https://nael5x.github.io/creative-ai/stack.html) | Build, save and share your own AI tool stack, without an account |
+| [New](https://nael5x.github.io/creative-ai/new.html) | See tools by the date they first entered the catalog |
+| [Updates](https://nael5x.github.io/creative-ai/updates.html) | Read recent updates from official release feeds |
+| [Quality](https://nael5x.github.io/creative-ai/quality.html) | See which entries were reviewed against official sources |
+
+## بالعربية
+
+Creative AI دليل مجاني ومفتوح المصدر لأدوات الذكاء الاصطناعي لا يحتاج إلى حساب. يشرح فائدة كل أداة ويقود إلى موقعها الرسمي، ويوضّح أي الأدوات رُوجعت مقابل مصادرها الرسمية. اقتراح أداة لا يعني إضافتها تلقائيًا.
+
+- **ابحث حسب المهمة:** اكتب ما تريد إنجازه بدل اسم الأداة.
+- **احصل على ترشيح:** اختر المهمة والميزانية والأولوية لتحصل على قائمة قصيرة مع سبب كل اختيار.
+- **قارن وابحث عن بدائل:** قارن بين أداتين أو ثلاث، أو اعثر على بدائل مجانية ومفتوحة المصدر.
+- **ساهم:** صحّح وصفًا أو أضف أداة أو حسّن الترجمة العربية. ابدأ من [دليل المساهمة](CONTRIBUTING.md).
 
 ## What the project does
 
