@@ -1736,6 +1736,14 @@
     "https://www.headshotpro.com/"
   ],
   [
+    "Health Vietnam",
+    "Healthcare",
+    "Multilingual medical information directory and AI-agent clinical toolkit providing 5 installable SKILL.md skills, a zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp), and 16 free WHO Asia-Pacific and clinical health calculators across 15 languages.",
+    "For clinicians, researchers, AI builders, and patients seeking evidence-grounded health guidance, Southeast Asian multilingual navigation, and zero-auth MCP clinical tools; educational resources do not replace licensed medical advice.",
+    "Free",
+    "https://github.com/healthvietnam/healthvietnam.com"
+  ],
+  [
     "Hebbia",
     "Research",
     "AI knowledge-work platform for analyzing large document collections and complex information tasks.",
