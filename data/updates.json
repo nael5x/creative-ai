@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:59:28.498112+00:00",
+  "updatedAt": "2027-01-02T06:42:25.084623+00:00",
   "items": [
     {
       "id": "tag:github.com,2008:Repository/658928958/v0.41.0-rc3",
@@ -502,6 +502,16 @@
       "why": "Useful for people who use Ollama or self-hosted models."
     },
     {
+      "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev22",
+      "title": "v1.15.0.dev22",
+      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev22",
+      "publishedAt": "2027-01-02T00:20:59Z",
+      "source": "Langflow",
+      "kind": "Visual AI builder",
+      "purpose": "Create AI flows visually and connect components.",
+      "why": "Useful for testing AI application ideas faster."
+    },
+    {
       "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev21",
       "title": "v1.15.0.dev21",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev21",
@@ -586,16 +596,6 @@
       "title": "v1.15.0.dev13",
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev13",
       "publishedAt": "2026-12-22T00:22:16Z",
-      "source": "Langflow",
-      "kind": "Visual AI builder",
-      "purpose": "Create AI flows visually and connect components.",
-      "why": "Useful for testing AI application ideas faster."
-    },
-    {
-      "id": "tag:github.com,2008:Repository/599320067/v1.15.0.dev12",
-      "title": "v1.15.0.dev12",
-      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev12",
-      "publishedAt": "2026-12-21T00:25:42Z",
       "source": "Langflow",
       "kind": "Visual AI builder",
       "purpose": "Create AI flows visually and connect components.",
@@ -802,10 +802,30 @@
       "why": "Useful for search and Q&A over documents or databases."
     },
     {
+      "id": "tag:www.producthunt.com,2005:Post/1390358",
+      "title": "Metal",
+      "url": "https://www.producthunt.com/products/metal-3",
+      "publishedAt": "2027-01-01T22:24:54-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
       "id": "tag:www.producthunt.com,2005:Post/1394072",
       "title": "Lucebox",
       "url": "https://www.producthunt.com/products/lucebox",
-      "publishedAt": "2027-01-01T11:44:05-08:00",
+      "publishedAt": "2027-01-01T22:29:49-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1388130",
+      "title": "Claude Live Translation",
+      "url": "https://www.producthunt.com/products/claude",
+      "publishedAt": "2027-01-01T22:33:59-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -815,7 +835,7 @@
       "id": "tag:www.producthunt.com,2005:Post/1393436",
       "title": "Skope",
       "url": "https://www.producthunt.com/products/skope-4",
-      "publishedAt": "2027-01-01T11:55:13-08:00",
+      "publishedAt": "2027-01-01T22:33:59-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -825,47 +845,17 @@
       "id": "tag:www.producthunt.com,2005:Post/1392700",
       "title": "Blober.io",
       "url": "https://www.producthunt.com/products/blober-io",
-      "publishedAt": "2027-01-01T11:44:08-08:00",
+      "publishedAt": "2027-01-01T22:30:04-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1394004",
-      "title": "Audial Audio to MIDI",
-      "url": "https://www.producthunt.com/products/audialmusic-ai",
-      "publishedAt": "2027-01-01T11:44:09-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1394159",
-      "title": "Grumbo",
-      "url": "https://www.producthunt.com/products/grumbo",
-      "publishedAt": "2027-01-01T11:50:16-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1393887",
-      "title": "StarVessel",
-      "url": "https://www.producthunt.com/products/starvessel",
-      "publishedAt": "2027-01-01T11:44:06-08:00",
-      "source": "Product Hunt",
-      "kind": "Discovery",
-      "purpose": "Discover newly launched products.",
-      "why": "Useful for spotting new tools; verify important claims on the official product page."
-    },
-    {
-      "id": "tag:www.producthunt.com,2005:Post/1394471",
-      "title": "DoTell",
-      "url": "https://www.producthunt.com/products/dotell",
-      "publishedAt": "2027-01-01T11:44:04-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1393934",
+      "title": "Omi TeamUp",
+      "url": "https://www.producthunt.com/products/omi-teamup",
+      "publishedAt": "2027-01-01T19:31:18-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
@@ -875,27 +865,37 @@
       "id": "tag:www.producthunt.com,2005:Post/1394070",
       "title": "Graphify",
       "url": "https://www.producthunt.com/products/graphify-4",
-      "publishedAt": "2027-01-01T11:50:19-08:00",
+      "publishedAt": "2027-01-01T21:27:15-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1390358",
-      "title": "Metal",
-      "url": "https://www.producthunt.com/products/metal-3",
-      "publishedAt": "2027-01-01T11:50:12-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1394159",
+      "title": "Grumbo",
+      "url": "https://www.producthunt.com/products/grumbo",
+      "publishedAt": "2027-01-01T22:16:12-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
       "why": "Useful for spotting new tools; verify important claims on the official product page."
     },
     {
-      "id": "tag:www.producthunt.com,2005:Post/1393216",
-      "title": "Kelvin",
-      "url": "https://www.producthunt.com/products/kelvin-2",
-      "publishedAt": "2027-01-01T11:50:19-08:00",
+      "id": "tag:www.producthunt.com,2005:Post/1389876",
+      "title": "Sturdy",
+      "url": "https://www.producthunt.com/products/sturdy-2",
+      "publishedAt": "2027-01-01T22:03:32-08:00",
+      "source": "Product Hunt",
+      "kind": "Discovery",
+      "purpose": "Discover newly launched products.",
+      "why": "Useful for spotting new tools; verify important claims on the official product page."
+    },
+    {
+      "id": "tag:www.producthunt.com,2005:Post/1393887",
+      "title": "StarVessel",
+      "url": "https://www.producthunt.com/products/starvessel",
+      "publishedAt": "2027-01-01T19:14:46-08:00",
       "source": "Product Hunt",
       "kind": "Discovery",
       "purpose": "Discover newly launched products.",
